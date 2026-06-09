@@ -1,62 +1,71 @@
 import os
+import sys
 import time
 import json
 import logging
 import random
+import subprocess
 from datetime import datetime
 
-from selenium import webdriver
-from selenium.webdriver.chrome.service import Service
-from selenium.webdriver.chrome.options import Options
+import undetected_chromedriver as uc
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium_stealth import stealth
-from webdriver_manager.chrome import ChromeDriverManager
 
 import config
 
 logger = logging.getLogger(__name__)
 
+def _get_chrome_version():
+    """Detects the exact major version of Chrome installed on the OS."""
+    if sys.platform == 'win32':
+        try:
+            import winreg
+            key = winreg.OpenKey(
+                winreg.HKEY_CURRENT_USER,
+                r'Software\Google\Chrome\BLBeacon',
+            )
+            ver = winreg.QueryValueEx(key, 'version')[0]
+            return int(ver.split('.')[0])
+        except Exception:
+            pass
+    for cmd in ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser']:
+        try:
+            out = subprocess.check_output(
+                [cmd, '--version'], stderr=subprocess.DEVNULL
+            ).decode()
+            return int(out.strip().split()[-1].split('.')[0])
+        except Exception:
+            continue
+    return None
+
 def _human_delay(lo=1.0, hi=3.0):
     time.sleep(random.uniform(lo, hi))
 
 def setup_driver():
-    chrome_options = Options()
+    chrome_options = uc.ChromeOptions()
+    
     if config.HEADLESS_MODE:
         chrome_options.add_argument("--headless=new")
     
     chrome_options.add_argument("--disable-blink-features=AutomationControlled")
-    chrome_options.add_experimental_option("excludeSwitches", ["enable-automation"])
-    chrome_options.add_experimental_option("useAutomationExtension", False)
     
     # Required for Linux/Docker
     chrome_options.add_argument("--no-sandbox")
     chrome_options.add_argument("--disable-dev-shm-usage")
     
-    driver_path = ChromeDriverManager().install()
+    # Fetch exact Chrome major version
+    ver = _get_chrome_version()
+    logger.info(f"Detected Chrome major version: {ver}")
     
-    # Workaround for ChromeDriverManager sometimes returning non-executable files (like LICENSE or THIRD_PARTY_NOTICES)
-    if not driver_path.endswith(".exe") and os.name == "nt":
-        # On Windows, look for chromedriver.exe in the same folder
-        parent = os.path.dirname(driver_path)
-        possible_exe = os.path.join(parent, "chromedriver.exe")
-        if os.path.exists(possible_exe):
-            driver_path = possible_exe
-    elif not driver_path.endswith("chromedriver") and os.name != "nt":
-         # On Linux, look for chromedriver in the same folder
-        parent = os.path.dirname(driver_path)
-        possible_exe = os.path.join(parent, "chromedriver")
-        if os.path.exists(possible_exe):
-            driver_path = possible_exe
-            
-    logger.info(f"Using ChromeDriver at: {driver_path}")
-    
-    driver = webdriver.Chrome(service=Service(driver_path), options=chrome_options)
+    # Build undetected_chromedriver
+    driver = uc.Chrome(options=chrome_options, version_main=ver)
     
     # Determine platform for stealth
     stealth_platform = "Win32" if os.name == "nt" else "Linux x86_64"
     
+    # Layer selenium-stealth on top
     stealth(driver,
             languages=["en-US", "en"],
             vendor="Google Inc.",

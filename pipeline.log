@@ -182,3 +182,18 @@ RuntimeError: Could not find target publication link.
 2026-06-09 08:37:46,229 - orchestrator - INFO - Generating output files (Data, Meta, ZIP)...
 2026-06-09 08:37:55,705 - file_generator - INFO - Generated output ZIP: D:\Projects\GCLR_Runbook\Output\Run_20260609_083746\GCLR_RUNBOOK_20260605.zip
 2026-06-09 08:37:55,707 - orchestrator - INFO - Pipeline completed successfully.
+2026-06-09 08:44:05,214 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-09 08:44:05,215 - scraper - INFO - Detected Chrome major version: 149
+2026-06-09 08:44:09,240 - undetected_chromedriver.patcher - INFO - patching driver executable C:\Users\casto\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2026-06-09 08:44:19,286 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-09 08:44:26,816 - scraper - INFO - Accepted cookies
+2026-06-09 08:44:28,741 - scraper - INFO - Selected report: COVID-19 loan guarantee schemes repayment data: March 2026 (5 June 2026)
+2026-06-09 08:44:33,016 - scraper - INFO - Navigating to HTML report: https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026
+2026-06-09 08:44:41,997 - orchestrator - INFO - Extracting data and metadata from HTML...
+2026-06-09 08:44:42,249 - orchestrator - INFO - Extracted data for 2026-Q1 (Released: 2026-06-05T11:00:00)
+2026-06-09 08:44:42,249 - orchestrator - INFO - Updating Master file...
+2026-06-09 08:44:42,292 - file_generator - INFO - Master file missing trailing newline. Adding one before append.
+2026-06-09 08:44:42,298 - file_generator - INFO - Updated master file with 2026-Q1 data.
+2026-06-09 08:44:42,299 - orchestrator - INFO - Generating output files (Data, Meta, ZIP)...
+2026-06-09 08:44:47,477 - file_generator - INFO - Generated output ZIP: D:\Projects\GCLR_Runbook\Output\Run_20260609_084442\GCLR_RUNBOOK_20260605.zip
+2026-06-09 08:44:47,487 - orchestrator - INFO - Pipeline completed successfully.
