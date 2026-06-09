@@ -1,0 +1,16 @@
+i forgot a very important part just above the headlines figurs  we have the headers (<header class="gem-c-inverse-header gem-c-inverse-header--html-publication-header govuk-!-padding-top-6 govuk-!-padding-bottom-6" dir="ltr">
+    
+  
+<div class="gem-c-heading  gem-c-heading--inverse govuk-!-margin-bottom-0">
+      <span class="govuk-caption-xl gem-c-heading__context">
+    Transparency data
+  </span>
+
+
+  <h1 class="gem-c-heading__text govuk-heading-xl">
+    COVID-19 loan guarantee schemes repayment data: March 2026
+</h1></div>
+
+    <p class="gem-c-inverse-header__subtext">Updated 5 June 2026</p>
+</header>) we have dates that are realy important to use we need to save them on the json too remember this date will help this way (Use time period from the report name and convert to YYYY-Q# fromat:) ro example (For example above time period will be 2026-Q1.) that is for the statement (March 2026) 
+ next is the date (Use LAST RELEASE DATE from the report name and convert to YYYY-MM-DDT11:00:00 format:) this is the part am talking about (Updated 5 June 2026)  we use it to name the file we gona have meta data and zip filenow test the script thoroughly play with the master file edit be for we run test prevous quateres too till we find out that its future prove take your time  (D:\Projects\GCLR_Runbook\Project_Information\additional information.txt)

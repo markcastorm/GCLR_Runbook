@@ -1,0 +1,1211 @@
+<html class="govuk-template govuk-template--rebranded" lang="en"><head>
+    <meta charset="utf-8">
+    <title lang="en">COVID-19 loan guarantee schemes repayment data: March 2026 - GOV.UK</title>
+
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-S5RQ7FTGVR&amp;cx=c&amp;gtm=4e6631" nonce=""></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-MG7HG5W"></script><script src="/assets/frontend/govuk_publishing_components/vendor/lux/lux-measurer-d66192b1b665d415e1874e49a48138b7ae339548aa6cdb8687c7f9933e72b969.js" async="async"></script>
+    <script src="/assets/frontend/govuk_publishing_components/rum-custom-data-b9e1806d1da2fa8ef1855d01aa71ba5eb0afc010dd2c4de3672cc7c7a39b0c8c.js" type="module"></script>
+    <script src="/assets/frontend/govuk_publishing_components/vendor/lux/lux-reporter-6d39cda3705e6dea64c8ee54a41d52526887a04dac98d19e1cd0464900d6f542.js" async="" defer=""></script><script src="/assets/frontend/govuk_publishing_components/rum-loader-a65b10e18ceeba3bd8a2eac507c7f2c513cdc82f35097df903fdea87f1dc2e33.js" async="async" data-lux-reporter-script="/assets/frontend/govuk_publishing_components/vendor/lux/lux-reporter-6d39cda3705e6dea64c8ee54a41d52526887a04dac98d19e1cd0464900d6f542.js"></script>
+
+    <meta name="govuk:components_gem_version" content="66.4.2">
+    <script src="/assets/frontend/govuk_publishing_components/load-analytics-271e37e8217a5a334485ddacf3b89104ab3c51a15fbdba31a9f6a2c54938aa14.js" type="module"></script>
+
+    <meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="EVZWFwNr-vixHQVqyaShjbjXywMmcJ89Km-RmB2n5jZkEDsfzTZcCqjxgBJjUh-SKtgMvPP89JEJrhvf7X0KPQ">
+
+    <link rel="stylesheet" href="/assets/frontend/application-5f3937abccf3af9987330d350b97d77600fc4d7982ebcdbe800cc8d288f43261.css" media="all">
+    <link rel="icon" sizes="48x48" href="/assets/frontend/favicon-24f9fbe064118d58937932e73edafd1d50cb60f7bd84f52308382a309bc2d655.ico">
+    <link rel="icon" sizes="any" href="/assets/frontend/favicon-d962d21b5bb443f546c097ea21b567cde639adef7370da45be5e349ba8d62d33.svg" type="image/svg+xml">
+    <link rel="mask-icon" href="/assets/frontend/govuk-icon-mask-cdf4265165f8d7f9eec54aa2c1dfbb3d8b6d297c5d7919f0313e0836a5804bb6.svg" color="#1d70b8">
+    <link rel="apple-touch-icon" href="/assets/frontend/govuk-icon-180-d45a306f0549414cfa5085f16e4a3816a77558b139e5bc226f23162d1d0decb0.png">
+
+    <meta name="theme-color" content="#1d70b8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:image" content="https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png">
+
+      
+<script type="application/ld+json">
+  {
+  "@context": "http://schema.org",
+  "@type": "FAQPage",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026"
+  },
+  "name": "COVID-19 loan guarantee schemes repayment data: March 2026",
+  "datePublished": "2026-06-05T09:00:02+01:00",
+  "dateModified": "2026-06-05T13:34:57+01:00",
+  "text": null,
+  "publisher": {
+    "@type": "Organization",
+    "name": "GOV.UK",
+    "url": "https://www.gov.uk",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-logo-b8553f688131fad665e52a8c2df7633f9cd1c0fffb9f69703cc68c728e7b3b74.png"
+    }
+  },
+  "image": [
+    "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
+    "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-4x3-194fde4197f00e669f6f52c182df2ed707bfb2024c9ef39f7a2ed20da62b90eb.png",
+    "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-16x9-30e6c0e035636ee6b9dc72ae254bcd4a925182805afe7c5b7170cf2394894b28.png"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Department for Business and Trade",
+    "url": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "1. Headline figures",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#headline-figures",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#headline-figures",
+        "text": "\u003cp\u003eThese are aggregated figures across all schemes.\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003e£76.84 billion: the total drawn value\u003c/li\u003e\n  \u003cli\u003e£5.54 billion: the outstanding balance of total drawn loans making payments on schedule\u003c/li\u003e\n  \u003cli\u003e£30.65 billion: the amount that has been fully repaid by borrowers\u003c/li\u003e\n  \u003cli\u003e£0.72 billion: the outstanding balance of loans in arrears that have not yet progressed to defaulted\u003c/li\u003e\n  \u003cli\u003e£0.18 billion: the outstanding balance of loans defaulted that have not yet progressed to claimed\u003c/li\u003e\n  \u003cli\u003e£0.20 billion: the outstanding balance of loans claimed that have not yet progressed to settled\u003c/li\u003e\n  \u003cli\u003e£12.98 billion: the total settled amount (the amount paid out to lenders under all schemes’ Guarantee Agreements)\u003c/li\u003e\n  \u003cli\u003e£26.58 billion: outstanding balance reduction (see appropriate paragraph for detailed explanation)\u003c/li\u003e\n  \u003cli\u003e£1.94 billion: the total drawn value flagged by lenders as suspected fraud* (\u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e)\u003c/li\u003e\n  \u003cli\u003e\n\u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e accounts for the majority of the COVID-19 loan schemes, by both volume and total value of loans\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003e(See Table 1, Table 6 and Table 10 for lender-level details of outstanding balances and final amounts for \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e, respectively).\u003c/p\u003e\u003cp\u003e*There are no \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e loans subject to the guarantee that have been flagged as suspected fraud by lenders.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. Reduction in guarantee obligations",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#reduction-in-guarantee-obligations",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#reduction-in-guarantee-obligations",
+        "text": "\u003cp\u003eAs the scheme portfolios are maturing, there is a degree of reduction in the schemes’ guarantee obligations. The contributory factors are reported in 2 data set categorisations as follows.\u003c/p\u003e\u003ch3 id=\"outstanding-balance-reduction\"\u003e2.1 Outstanding balance reduction\u003c/h3\u003e\u003cp\u003eTo date, the outstanding balance of total drawn loans has reduced by £26.58 billion with a corresponding reduction in obligations under the schemes’ guarantees. Reasons for this reduction include:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003estandard repayments as per the loan’s repayment plan\u003c/li\u003e\n  \u003cli\u003erecoveries made prior to a claim\u003c/li\u003e\n  \u003cli\u003eone-off lump sum overpayments\u003c/li\u003e\n  \u003cli\u003eclaimed and settled \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e facilities only, the 20% of the outstanding balance that was not guaranteed and therefore not paid by government\u003c/li\u003e\n  \u003cli\u003eother ad-hoc payments that have reduced the outstanding balance of the loans\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eThere is no obligation for lenders to report standard repayments until a facility is in arrears or defaults. Consequently, reductions in outstanding balances are calculated based on term, drawn value, arrears and whether any forbearance measures have been agreed such as Pay As You Grow. Loans amortise at different rates and the standard repayment plans will vary.\u003c/p\u003e\u003ch3 id=\"guarantee-removals\"\u003e2.2 Guarantee removals\u003c/h3\u003e\u003cp\u003eGuarantee removals most frequently occur when lenders, either through their own processes or in discussion with British Business Bank, identify issues within their portfolio of scheme facilities. Issues can include matters such as data entry errors or where the lender wishes to voluntarily remove the facility from guarantee cover for other reasons. Where specific facilities are identified, each facility is reviewed and, where that facility has been settled, the payment claim that has been paid by the guarantor (together with the relevant Business Interruption Payment (\u003cabbr title=\"Business Interruption Payment\"\u003eBIP\u003c/abbr\u003e) or Scheme Lender Fee, or both, where appropriate) is refunded by the lender accordingly.\u003c/p\u003e\u003cp\u003eAs at 31 March 2026, the government guarantee has been removed from 14,757 loans to a total value of £1.16 billion with the following breakdown for each scheme:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003e\n\u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e – the government guarantee has been removed from 14,121 loans to a total value of £499.68 million\u003c/li\u003e\n  \u003cli\u003e\n\u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e – the government guarantee has been removed from 622 loans to a total value of £155.7 million\u003c/li\u003e\n  \u003cli\u003e\n\u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e – the government guarantee has been removed from 14 loans to a total value of £504.72 million\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eAs at 31 March 2026, the government guarantee has been removed for the following reasons:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003elender discussion – the government guarantee has been removed from 7,639 loans to a total value of £737.62 million\u003c/li\u003e\n  \u003cli\u003edata entry error – the government guarantee has been removed from 7,118 loans to a total value of £422.48 million\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eGuarantee removal values and volumes can and do fluctuate; guarantees can be retrospectively removed or added at any given time. All amendments are processed in accordance with British Business Bank and scheme governance requirements.\u003c/p\u003e\u003cp\u003eIt is important to note that the number and value of loans removed from guarantee represents the gross figure, before any data corrections have been made and re-entered on the scheme portal. As such, this does not equate to the value of the reduction in taxpayer liability. The nature in which the removals data is entered onto the scheme portal is such that it is not possible to identify the net figure.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3. Bounce Back Loan Scheme (BBLS) performance data",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#bounce-back-loan-scheme-bbls-performance-data",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#bounce-back-loan-scheme-bbls-performance-data",
+        "text": "\u003cp\u003eBusinesses have drawn a total of £46.47 billion (see Table 3). 66.33% of \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e facilities by volume are either fully repaid (19.38% – up from 17.89% in the last quarterly publication) or on schedule (46.95% – down from 48.99% in the last quarterly publication). 3.87% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.70% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 28.29% of the total \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e facilities by volume (see Table 2 and Figure 1).\u003c/p\u003e\u003cp\u003eLenders have flagged £1.88 billion of the £46.47 billion of \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e drawn value as suspected fraud (see Table 3). The data shows that, of the £11.82 billion total settled amount as at 31 March 2026, £1.58 billion has been paid out to lenders against loans with a suspected fraud flag (see Table 4). Since fraudulent loans are likely to be among the first to default, it is assumed that the proportion of guarantee claims linked to loans with a suspected fraud flag should decline as the scheme matures, although this will only become apparent over time.\u003c/p\u003e\u003ch4 id=\"figure-1-furthest-life-event-reached-by-volume-percentage-of-facilities--bbls\"\u003eFigure 1: Furthest life event reached by volume (percentage of facilities) – \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e\n\u003c/h4\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/69fb467acd2e0e8b5b20b1d4/Chart_1.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch4 id=\"notes-on-figure-1\"\u003eNotes on Figure 1\u003c/h4\u003e\u003cp\u003eFully repaid is the final life event, but is displayed first in this figure for readability.\u003c/p\u003e\u003cp\u003eFigure 1 shows the volume of \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan-level data from lenders, which reports the status of each loan – rather than the value of the loans (where, there may be small discrepancies in the total depending on the precise payment status of the loans).\u003c/p\u003e\u003ch3 id=\"pay-as-you-grow-payg\"\u003e3.1 Pay As You Grow (PAYG)\u003c/h3\u003e\u003cp\u003e37.17% of \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e businesses have used one or more of the Pay As You Grow options offered under the scheme (up from 37.04%  since the last quarterly publication). These options give greater flexibility to businesses that wish to manage their loan repayments more effectively by offering a variety of options to structure their repayments (see Table 5).\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "4. Coronavirus Business Interruption Loan Scheme (CBILS) performance data:",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#coronavirus-business-interruption-loan-scheme-cbils-performance-data",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#coronavirus-business-interruption-loan-scheme-cbils-performance-data",
+        "text": "\u003cp\u003eBusinesses have drawn a total of £25.83 billion (see Table 8). 87.38% of \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e facilities by volume are either fully repaid (64.55% – up from 60.40% in the last quarterly publication) or on schedule (22.82% – down from 27.23% in the last quarterly publication). 0.97% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.42% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 10.94% of the total \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e facilities by volume (see Table 7 and Figure 2).\u003c/p\u003e\u003cp\u003eLenders have flagged £0.06 billion of the £25.83 billion of \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e drawn value as suspected fraud (see Table 8). The data shows that, of the £1.11 billion total settled amount as at 31 March 2026, £0.03 billion has been paid out to lenders against loans with a suspected fraud flag (see Table 9).\u003c/p\u003e\u003ch4 id=\"figure-2-furthest-life-event-reached-by-volume-percentage-of-facilities--cbils\"\u003eFigure 2: Furthest life event reached by volume (percentage of facilities) – \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e\n\u003c/h4\u003e\u003ch5 id=\"lenders-with-more-than-4000-facilities\"\u003eLenders with more than 4,000 facilities\u003c/h5\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/6a22b784f56856fd11c0b0b6/Chart_2.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch5 id=\"lenders-with-201-to-4000-facilities\"\u003eLenders with 201 to 4,000 facilities\u003c/h5\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/6a22b792f56856fd11c0b0b7/Chart_3.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch5 id=\"lenders-with-76-to-200-facilities\"\u003eLenders with 76 to 200 facilities\u003c/h5\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/6a22b79c8e85b4e5346abfd8/Chart_4.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch5 id=\"lenders-with-26-to-75-facilities\"\u003eLenders with 26 to 75 facilities\u003c/h5\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/6a22b7a756960b0542c0b0b2/Chart_5.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch4 id=\"lenders-with-fewer-than-26-facilities\"\u003eLenders with fewer than 26 facilities\u003c/h4\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/6a22b7b08e85b4e5346abfd9/Chart_6.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch4 id=\"notes-on-figure-2\"\u003eNotes on Figure 2\u003c/h4\u003e\u003cp\u003eFully repaid is the final life event, but is displayed first in this figure for readability.\u003c/p\u003e\u003cp\u003eFigure 2 shows the volume of \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan-level data from lenders, which reports the status of each loan – rather than the value of the loans (where, there may be small discrepancies in the total depending on the precise payment status of the loans).\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5. Coronavirus Large Business Interruption Loan Scheme (CLBILS) performance data",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#coronavirus-large-business-interruption-loan-scheme-clbils-performance-data",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#coronavirus-large-business-interruption-loan-scheme-clbils-performance-data",
+        "text": "\u003cp\u003eBusinesses have drawn a total of £4.54 billion (see Table 12). 97.36% of \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e facilities by volume are either fully repaid (96.39% – up from 96.11% in the last quarterly publication) or on schedule (0.97% – down from 1.25% in the last quarterly publication). 0.28% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.14% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 2.22% of the total \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e facilities by volume (see Table 11 and Figure 3).\u003c/p\u003e\u003cp\u003eThere are no \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e loans subject to the guarantee that have been flagged as suspected fraud by lenders.\u003c/p\u003e\u003ch4 id=\"figure-3-furthest-life-event-reached-by-volume-percentage-of-facilities--clbils\"\u003eFigure 3: Furthest life event reached by volume (percentage of facilities) – \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e\n\u003c/h4\u003e\u003cfigure class=\"image embedded\"\u003e\u003cdiv class=\"img\"\u003e\u003cimg src=\"https://assets.publishing.service.gov.uk/media/69fb46c0cd2e0e8b5b20b1d6/Chart_7.svg\" alt=\"\"\u003e\u003c/div\u003e\u003c/figure\u003e\u003ch4 id=\"notes-on-figure-3\"\u003eNotes on Figure 3\u003c/h4\u003e\u003cp\u003eFully repaid is the final life event, but is displayed first in this figure for readability.\u003c/p\u003e\u003cp\u003eFigure 3 shows the volume of \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan level data from lenders which reports the status of each loan – rather than the value of the loans (where,  there may be small discrepancies in the total depending on the precise payment status of the loans).\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "6. Notes on suspected fraud reporting",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#notes-on-suspected-fraud-reporting",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#notes-on-suspected-fraud-reporting",
+        "text": "\u003cp\u003eThe figures presented in this publication are indicative levels of suspected fraud identified as at 31 March 2026. These data points are reliant on lenders’ fraud tolerance thresholds. A loan facility is marked as suspected fraud where a lender has determined that there are sufficient grounds to suspect that fraud may have occurred, and further investigation is warranted.\u003c/p\u003e\u003cp\u003eLenders are continually adapting their processes for identifying and combatting fraud to counter new methods employed by bad actors. As such, figures for suspected fraud will vary from quarter to quarter, both for individual lenders and the overall schemes.\u003c/p\u003e\u003cp\u003eIt is important to note that ‘suspected fraud’ will not necessarily equate to actual fraud in the scheme and the marking of a loan as ‘suspected fraud’ within the scheme portal does not necessarily mean that there has been any proven wrongdoing on the part of the borrower. Lenders are not law enforcement agencies or investigatory organisations. Ultimately it is for law enforcement and the courts to determine if fraud has been committed.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7. Data tables",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#data-tables",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#data-tables",
+        "text": "\u003cp\u003eThe \u003ca rel=\"external\" href=\"https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods\"\u003edata tables for COVID-19 loan guarantee schemes\u003c/a\u003e are published alongside the release.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "8. Definitions",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#definitions",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#definitions",
+        "text": "\u003ch3 id=\"loan-values\"\u003e8.1 Loan values\u003c/h3\u003e\u003cp\u003eThe value for:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003e‘claimed’ is the amount claimed under the guarantee\u003c/li\u003e\n  \u003cli\u003e‘settled’ is the amount paid out under the guarantee\u003c/li\u003e\n  \u003cli\u003e‘fully repaid’ is the full loan amount\u003c/li\u003e\n  \u003cli\u003eall other life events is the outstanding balance\u003c/li\u003e\n\u003c/ul\u003e\u003ch3 id=\"other-definitions\"\u003e8.2 Other definitions\u003c/h3\u003e\u003ch4 id=\"arrears\"\u003eArrears\u003c/h4\u003e\u003cp\u003eLoans with missed repayments are deemed to be in arrears. Loans are tracked in 30, 60 and 90-day cohorts by lenders to manage risk. Lenders report monthly arrears updates through the scheme portal on a ‘best endeavours’ basis. Some lenders submit arrears via the automated (API) functionality in the scheme portal, but it is not always possible for smaller lenders to integrate with this functionality so arrears are sometimes entered manually. Loans in arrears that have moved to a later life cycle stage (such as defaulted) will be reported in the later life cycle stage but may still carry arrears. At the time of this event occurring, this is an actual balance, and not estimated.\u003c/p\u003e\u003ch4 id=\"claimed\"\u003eClaimed\u003c/h4\u003e\u003cp\u003eThe lender has submitted a claim under the guarantee. Loans sit in the claimed status while British Business Bank awaits/processes the invoice for the claim and runs relevant checks. Under the terms of the guarantee, lenders may submit claims quarterly and then the claim must be paid within 30 days of receipt of the claims invoice.\u003c/p\u003e\u003ch4 id=\"claimed-value-reason-fraud\"\u003eClaimed value (reason fraud)\u003c/h4\u003e\u003cp\u003eThis indicates suspected fraud at the time of submitting a claim. Not all these facilities will materialise as actual fraud. Lenders give a reason for a claim being made when they submit a claim on the guarantee. Currently, there are only 2 reasons a lender can provide for submitting a claim – either credit loss or fraud. This is separate to the process of marking a loan as suspected fraud and lenders cannot change the reason for a claim being made once the claim is settled. This value is the amount claimed under the respective guarantee agreement for all loans that have had a claim made where the claim reason is fraud.\u003c/p\u003e\u003ch4 id=\"defaulted\"\u003eDefaulted\u003c/h4\u003e\u003cp\u003eLoans where the lender has issued a formal demand to the borrower. At the time of this occurring, this is an actual balance, and not estimated.\u003c/p\u003e\u003ch4 id=\"drawn-value\"\u003eDrawn value\u003c/h4\u003e\u003cp\u003eThe total loan amount for loans which have been drawn down by the borrower.\u003c/p\u003e\u003ch4 id=\"facility-or-facilities\"\u003eFacility or facilities\u003c/h4\u003e\u003cp\u003eRefers to a COVID-19 Loan Scheme facility or facilities, being either a term loan facility, a revolving credit facility, an invoice finance facility, or an asset finance facility (as applicable) made available by an accredited lender to a borrower.\u003c/p\u003e\u003ch4 id=\"fully-repaid\"\u003eFully repaid\u003c/h4\u003e\u003cp\u003eThe facility is considered closed as there is no outstanding balance guaranteed, this may be due to the scheme facility being fully repaid or due to the lender disclaiming the guarantee.\u003c/p\u003e\u003ch4 id=\"guarantee-removals--lender-discussion\"\u003eGuarantee removals – lender discussion\u003c/h4\u003e\u003cp\u003eGuarantee removals in this category can be attributed to ongoing discussion between British Business Bank and lenders. The rationale for guarantee removal includes:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003efailure to comply with the terms of the Guarantee Agreement\u003c/li\u003e\n  \u003cli\u003evoluntary removal by a lender (for example, following negotiations with British Business Bank or due to a lender’s internal processes)\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eWhile the lender is still required to abide by the agreement with the borrower and adhere to all regulatory requirements, the guarantee removal results in no further liability to the taxpayer for the original guaranteed portion of the facility.\u003c/p\u003e\u003ch4 id=\"guarantee-removals--data-entry-error\"\u003eGuarantee removals – data entry error\u003c/h4\u003e\u003cp\u003eLenders continuously upload data into the British Business Bank scheme portal. On occasion data errors occur. Guarantee removals in this category occur when:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003ea lender has mistakenly uploaded the same facility more than once into the British Business Bank scheme portal\u003c/li\u003e\n  \u003cli\u003ea lender has mistakenly entered incorrect facility details that cannot be easily rectified in the scheme portal due to strict data checks and controls\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eOnce identified, the duplicated or incorrect data is removed from the scheme portal. If necessary, corrected data is then re-entered onto the scheme portal. Only the value of the original or the correct facility remains guaranteed.\u003c/p\u003e\u003ch4 id=\"loan\"\u003eLoan\u003c/h4\u003e\u003cp\u003eIncludes term loan facilities only for \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, but for \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e this also includes, for certain lenders, revolving credit, asset finance and invoice finance facilities.\u003c/p\u003e\u003ch4 id=\"on-schedule\"\u003eOn schedule\u003c/h4\u003e\u003cp\u003eThe loan is being repaid as expected, including loans for which repayment is not yet due. The government paid a Business Interruption Payment (\u003cabbr title=\"Business Interruption Payment\"\u003eBIP\u003c/abbr\u003e) to cover the first 12 months of interest due on a \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e loan. For \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, monthly principal repayments were not due to commence until the end of the 12-month period.\u003c/p\u003e\u003cp\u003eThe government also paid a \u003cabbr title=\"Business Interruption Payment\"\u003eBIP\u003c/abbr\u003e for \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e which covered the first 12 months of interest and upfront fees on the facility. There were no features similar to \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e in \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e in relation to 12-month payment holidays for monthly principal payments.\u003c/p\u003e\u003ch4 id=\"outstanding-balance\"\u003eOutstanding balance\u003c/h4\u003e\u003cp\u003eWhen used to describe facilities on schedule, for \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e this is the remaining principal balance of the facilities. This figure is provided by lenders on a monthly basis until a facility defaults or is fully repaid. For \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e this is a projected figure based on the amortisation profile of individual facilities. It uses existing data points to identify the remaining facility value but is limited due to some data not being available.\u003c/p\u003e\u003ch4 id=\"of-drawn-value\"\u003e% of drawn value\u003c/h4\u003e\u003cp\u003eA lender’s total drawn value as a percentage of total drawn value in the scheme.\u003c/p\u003e\u003ch4 id=\"scheme-portal\"\u003eScheme portal\u003c/h4\u003e\u003cp\u003eThe database hosted by British Business Bank as part of its role in administering the schemes. It is used by all accredited scheme lenders to report on guaranteed loans and make claims under the Guarantee Agreement. The reporting requirements have evolved over time. The portal is updated at various points in a loan life cycle as reported by lenders.\u003c/p\u003e\u003cp\u003eThe scheme portal is the system of record for all facilities delivered through the COVID-19 debt guarantee schemes (which includes \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e). Under the terms of the Guarantee Agreements, accredited lenders must submit facility-level data into the portal on a periodic basis to allow British Business Bank to track the exposure of His Majesty’s Government (HMG) to the portfolio.\u003c/p\u003e\u003ch4 id=\"settled\"\u003eSettled\u003c/h4\u003e\u003cp\u003eSettlement has been made following a lender making a claim. Once the guarantee claim is processed and payment is released, the loan is marked as settled on the scheme portal.\u003c/p\u003e\u003cp\u003e80% of the drawn value for \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e is guaranteed, compared to 100% of the drawn value of \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e (in each case minus any payments and recoveries made in respect of the loan). The guarantee covers interest for \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e and for the revolving credit and invoice finance variants of \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e. All businesses remain responsible for repaying their loans under the schemes and are fully liable for the debt before, as well as after, a claim is made on the guarantee.\u003c/p\u003e\u003ch4 id=\"suspected-fraud\"\u003eSuspected fraud\u003c/h4\u003e\u003cp\u003eDrawn facilities which are currently flagged as suspected fraud by lenders. This flag can be added or removed by lenders at any point, and only the latest position can be provided. Suspected fraud value is a subset of the drawn value.\u003c/p\u003e\u003ch4 id=\"suspected-fraud-value\"\u003eSuspected fraud value\u003c/h4\u003e\u003cp\u003eValue of drawn loans which are currently flagged as suspected fraud by lenders.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "9. Limitations and further considerations",
+      "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#limitations-and-further-considerations",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026#limitations-and-further-considerations",
+        "text": "\u003cp\u003eThe following should be considered in relation to the data:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003edata is as at 31 March 2026, unless otherwise stated, and extracted on 17 April 2026, from the information continuously submitted to the scheme portal by accredited scheme lenders; the accuracy of the data in the scheme portal is dependent on lenders submitting accurate and timely data and the data is not real-time\u003c/li\u003e\n  \u003cli\u003ethe terms of and the timing of the \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e, and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e was exceptional and may not be representative of the lenders’ risk appetites, their general loan credit quality, or their default experience on their business-as-usual lending\u003c/li\u003e\n  \u003cli\u003egiven the size of the \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e, the large numbers of loans, and the speed at which they were offered and drawn down, data being collected remains fluid and subject to refining and correction over time\u003c/li\u003e\n  \u003cli\u003ethe timing and level of claims made under the guarantee will vary according to a lender’s business model and the characteristics of their customers (for example, repayment options offered, age of businesses, whether \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e or \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e loans were offered to new customers or only the lender’s existing customers)\u003c/li\u003e\n  \u003cli\u003ethe scale of the schemes means some lenders were more advanced than others in operationalising their claims and recoveries processes, which could have led to figures being distorted initially but this will stabilise over time; lenders may submit guarantee claims quarterly in line with the terms of the guarantee\u003c/li\u003e\n  \u003cli\u003elenders report arrears at different stages in a loan life cycle; what one lender may report as arrears another lender may not (for example some lenders will only report arrears at 90 days past due while others report arrears at 31 days past due); as such, comparisons should not be drawn from arrears data\u003c/li\u003e\n  \u003cli\u003ethe Guarantee Agreements do not prescribe when a lender should serve demand on a borrower; this means that some lenders’ defaults will appear higher than others, but this may be because of their approach to the timing (among other things) as opposed to an indication of borrower behaviour or any overall management issues of their book\u003c/li\u003e\n  \u003cli\u003eclaims on the guarantee may subsequently benefit from recovery receipts achieved at a later date (which are not reflected in the figures in this release), in which case the net cost to government would reduce; all borrowers remain liable to repay the debt after a claim has been made under the \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e Guarantee Agreements\u003c/li\u003e\n  \u003cli\u003efor the \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e portfolio lenders may have responsibly fulfilled scheme requirements but still experience a high comparative level of borrower defaults given the relaxation of credit or affordability checks\u003c/li\u003e\n  \u003cli\u003ethe number of loans claimed, and value, is not necessarily related to the amount of fraud in a lender’s portfolio\u003c/li\u003e\n  \u003cli\u003eall data excludes loans where a scheme guarantee has been removed and the facility is no longer covered by a scheme\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eBritish Business Bank periodically carries out assurance reviews on the lenders for compliance with the scheme Guarantee Agreements. The assurance programme includes assurance reviews of lenders’ submissions to the scheme portal. However, British Business Bank does not verify the data in the scheme portal against the data in the lender’s systems (the ‘source data’) on a real time basis. The accuracy of the reported data in this publication is therefore dependent on accredited scheme lenders reporting the source data they hold on their systems into the scheme portal in a timely and accurate manner. British Business Bank and the Department for Business and Trade can therefore make no warranties as to whether the source data has been reported accurately.\u003c/p\u003e\u003cp\u003eAny party choosing to rely on the data detailed in this release (or any part of it) does so at its own risk. To the fullest extent permitted by law, neither British Business Bank nor the Department for Business and Trade assumes any responsibility or liability to any other party in respect of this data.\u003c/p\u003e\u003cp\u003eThe data presented here will be refreshed quarterly and the next release in late summer 2026 will include data as at 30 June 2026.\u003c/p\u003e\u003ch3 id=\"further-information\"\u003e9.1 Further information\u003c/h3\u003e\u003cp\u003eFurther information on \u003cabbr title=\"Bounce Back Loan Scheme\"\u003eBBLS\u003c/abbr\u003e, \u003cabbr title=\"Coronavirus Business Interruption Loan Scheme\"\u003eCBILS\u003c/abbr\u003e and \u003cabbr title=\"Coronavirus Large Business Interruption Loan Scheme\"\u003eCLBILS\u003c/abbr\u003e is available on the \u003ca rel=\"external\" href=\"https://www.british-business-bank.co.uk/\"\u003eBritish Business Bank website\u003c/a\u003e.\u003c/p\u003e"
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="canonical" href="https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">
+
+<meta property="og:site_name" content="GOV.UK">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">
+<meta property="og:title" content="COVID-19 loan guarantee schemes repayment data: March 2026">
+<meta property="og:description" content="">
+
+  <meta name="twitter:card" content="summary">
+
+
+  <link rel="stylesheet" href="/assets/frontend/views/_html-publication-b7ea8d38565a2f21fb6751ef6d5530d3316c816f4a76c335976e827f2b4506ee.css">
+  <link rel="stylesheet" href="/assets/frontend/views/_csv_preview-bdcc3de538cbb0e5c56fff165b828d91db9bac49da943e57a1c78125e6175327.css">
+
+  <meta name="csp-nonce" content="dou7eVo/DxDebcJG7Tgvug==">
+  <link title="Search" rel="search" type="application/opensearchdescription+xml" href="/search/opensearch.xml">
+    
+  <meta name="govuk:format" content="html_publication">
+  <meta name="govuk:publishing-app" content="whitehall">
+  <meta name="govuk:rendering-app" content="frontend">
+  <meta name="govuk:schema-name" content="html_publication">
+  <meta name="govuk:content-id" content="e0b2022f-dea0-4fad-ae48-9a018859ac7b">
+  <meta name="govuk:ga4-base-path" content="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">
+  <meta name="govuk:first-published-at" content="2026-06-05T09:00:02+01:00">
+  <meta name="govuk:updated-at" content="2026-06-05T15:18:02+01:00">
+  <meta name="govuk:public-updated-at" content="2026-06-05T13:34:57+01:00">
+  <meta name="govuk:primary-publishing-organisation" content="Department for Business and Trade">
+  <meta name="govuk:organisations" content="&lt;D1382&gt;&lt;OT1148&gt;">
+
+
+
+
+  
+  
+
+  </head>
+  <body class="gem-c-layout-for-public govuk-template__body js-enabled govuk-frontend-supported" data-new-gr-c-s-check-loaded="14.1299.0" data-gr-ext-installed="">
+    <script nonce="">
+//<![CDATA[
+      document.body.className += ' js-enabled' + ('noModule' in HTMLScriptElement.prototype ? ' govuk-frontend-supported' : '');
+
+//]]>
+</script>      
+<div id="global-cookie-message" data-module="cookie-banner" data-nosnippet="" aria-label="Cookies on GOV.UK" class="gem-c-cookie-banner govuk-clearfix govuk-cookie-banner js-banner-wrapper" role="region" hidden="hidden" data-cookie-banner-module-started="true">
+  <div class="govuk-cookie-banner__message govuk-width-container">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h2 class="govuk-cookie-banner__heading govuk-heading-m">Cookies on GOV.UK</h2>
+        <div tabindex="-1" class="govuk-cookie-banner__content gem-c-cookie-banner__confirmation">
+          <div class="gem-c-cookie-banner__content"><p class="govuk-body">We use some essential cookies to make this website work.</p><p class="govuk-body">We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.</p><p class="govuk-body">We also use cookies set by other sites to help us deliver content from their services.</p></div>
+          <p class="gem-c-cookie-banner__confirmation-message--accepted govuk-body" hidden="" data-ga4-cookie-banner="" data-module="ga4-link-tracker" data-ga4-set-indexes="" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;cookie banner&quot;,&quot;section&quot;:&quot;You have accepted additional cookies&quot;,&quot;index_total&quot;:1}" data-ga4-link-tracker-module-started="true">You have accepted additional cookies. <span class="gem-c-cookie-banner__confirmation-message">You can <a class="govuk-link" href="/help/cookies" data-ga4-index="{&quot;index_link&quot;: 1}">change your cookie settings</a> at any time.</span></p>
+          <p class="gem-c-cookie-banner__confirmation-message--rejected govuk-body" hidden="">You have rejected additional cookies. <span class="gem-c-cookie-banner__confirmation-message">You can <a class="govuk-link" href="/help/cookies">change your cookie settings</a> at any time.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="js-confirmation-buttons govuk-button-group">
+        
+
+  <button class="gem-c-button govuk-button" type="submit" data-accept-cookies="true" data-cookie-types="all">Accept additional cookies</button>
+
+
+        
+
+  <button class="gem-c-button govuk-button" type="submit" data-reject-cookies="true">Reject additional cookies</button>
+
+
+        <a class="govuk-link" href="/help/cookies">View cookies</a>
+    </div>
+    <div hidden="" class="js-hide-button govuk-button-group">
+      <button class="gem-c-cookie-banner__hide-button govuk-button" data-hide-cookie-banner="true" data-module="ga4-event-tracker" data-ga4-event="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;cookie banner&quot;,&quot;action&quot;:&quot;closed&quot;,&quot;section&quot;:&quot;You have accepted additional cookies&quot;}" data-ga4-event-tracker-module-started="true">
+          Hide cookie message
+        </button>
+    </div>
+  </div>
+</div>
+      <a data-module="govuk-skip-link" class="gem-c-skip-link govuk-skip-link govuk-!-display-none-print" href="#content" data-govuk-skip-link-init="" data-govuk-skip-link-module-started="true">Skip to main content</a>
+
+          <header data-module="ga4-event-tracker ga4-link-tracker" data-ga4-expandable="" class="gem-c-layout-super-navigation-header" data-ga4-event-tracker-module-started="true" data-ga4-link-tracker-module-started="true">
+<div class="gem-c-layout-super-navigation-header__container govuk-width-container">
+  <nav aria-labelledby="super-navigation-menu-heading" class="gem-c-layout-super-navigation-header__content js-module-initialised" data-module="super-navigation-mega-menu" data-super-navigation-mega-menu-module-started="true">
+    <div class="gem-c-layout-super-navigation-header__header-logo">
+      <a class="govuk-header__link govuk-header__link--homepage" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;external&quot;:&quot;false&quot;,&quot;text&quot;:&quot;GOV.UK&quot;,&quot;section&quot;:&quot;Logo&quot;,&quot;index_link&quot;:1,&quot;index_section&quot;:0,&quot;index_section_count&quot;:2,&quot;index_total&quot;:1}" id="logo" aria-label="Go to the GOV.UK homepage" href="/">
+        <svg xmlns="http://www.w3.org/2000/svg" focusable="false" role="img" viewBox="0 0 324 60" height="30" width="162" fill="currentcolor" class="govuk-header__logotype" aria-label="GOV.UK">
+  <title>GOV.UK</title>
+  <g>
+    <circle cx="20" cy="17.6" r="3.7"></circle>
+    <circle cx="10.2" cy="23.5" r="3.7"></circle>
+    <circle cx="3.7" cy="33.2" r="3.7"></circle>
+    <circle cx="31.7" cy="30.6" r="3.7"></circle>
+    <circle cx="43.3" cy="17.6" r="3.7"></circle>
+    <circle cx="53.2" cy="23.5" r="3.7"></circle>
+    <circle cx="59.7" cy="33.2" r="3.7"></circle>
+    <circle cx="31.7" cy="30.6" r="3.7"></circle>
+    <path d="M33.1,9.8c.2-.1.3-.3.5-.5l4.6,2.4v-6.8l-4.6,1.5c-.1-.2-.3-.3-.5-.5l1.9-5.9h-6.7l1.9,5.9c-.2.1-.3.3-.5.5l-4.6-1.5v6.8l4.6-2.4c.1.2.3.3.5.5l-2.6,8c-.9,2.8,1.2,5.7,4.1,5.7h0c3,0,5.1-2.9,4.1-5.7l-2.6-8ZM37,37.9s-3.4,3.8-4.1,6.1c2.2,0,4.2-.5,6.4-2.8l-.7,8.5c-2-2.8-4.4-4.1-5.7-3.8.1,3.1.5,6.7,5.8,7.2,3.7.3,6.7-1.5,7-3.8.4-2.6-2-4.3-3.7-1.6-1.4-4.5,2.4-6.1,4.9-3.2-1.9-4.5-1.8-7.7,2.4-10.9,3,4,2.6,7.3-1.2,11.1,2.4-1.3,6.2,0,4,4.6-1.2-2.8-3.7-2.2-4.2.2-.3,1.7.7,3.7,3,4.2,1.9.3,4.7-.9,7-5.9-1.3,0-2.4.7-3.9,1.7l2.4-8c.6,2.3,1.4,3.7,2.2,4.5.6-1.6.5-2.8,0-5.3l5,1.8c-2.6,3.6-5.2,8.7-7.3,17.5-7.4-1.1-15.7-1.7-24.5-1.7h0c-8.8,0-17.1.6-24.5,1.7-2.1-8.9-4.7-13.9-7.3-17.5l5-1.8c-.5,2.5-.6,3.7,0,5.3.8-.8,1.6-2.3,2.2-4.5l2.4,8c-1.5-1-2.6-1.7-3.9-1.7,2.3,5,5.2,6.2,7,5.9,2.3-.4,3.3-2.4,3-4.2-.5-2.4-3-3.1-4.2-.2-2.2-4.6,1.6-6,4-4.6-3.7-3.7-4.2-7.1-1.2-11.1,4.2,3.2,4.3,6.4,2.4,10.9,2.5-2.8,6.3-1.3,4.9,3.2-1.8-2.7-4.1-1-3.7,1.6.3,2.3,3.3,4.1,7,3.8,5.4-.5,5.7-4.2,5.8-7.2-1.3-.2-3.7,1-5.7,3.8l-.7-8.5c2.2,2.3,4.2,2.7,6.4,2.8-.7-2.3-4.1-6.1-4.1-6.1h10.6,0Z"></path>
+  </g>
+  <circle class="govuk-logo-dot" cx="226" cy="36" r="7.3"></circle>
+  <path d="M93.94 41.25c.4 1.81 1.2 3.21 2.21 4.62 1 1.4 2.21 2.41 3.61 3.21s3.21 1.2 5.22 1.2 3.61-.4 4.82-1c1.4-.6 2.41-1.4 3.21-2.41.8-1 1.4-2.01 1.61-3.01s.4-2.01.4-3.01v.14h-10.86v-7.02h20.07v24.08h-8.03v-5.56c-.6.8-1.38 1.61-2.19 2.41-.8.8-1.81 1.2-2.81 1.81-1 .4-2.21.8-3.41 1.2s-2.41.4-3.81.4a18.56 18.56 0 0 1-14.65-6.63c-1.6-2.01-3.01-4.41-3.81-7.02s-1.4-5.62-1.4-8.83.4-6.02 1.4-8.83a20.45 20.45 0 0 1 19.46-13.65c3.21 0 4.01.2 5.82.8 1.81.4 3.61 1.2 5.02 2.01 1.61.8 2.81 2.01 4.01 3.21s2.21 2.61 2.81 4.21l-7.63 4.41c-.4-1-1-1.81-1.61-2.61-.6-.8-1.4-1.4-2.21-2.01-.8-.6-1.81-1-2.81-1.4-1-.4-2.21-.4-3.61-.4-2.01 0-3.81.4-5.22 1.2-1.4.8-2.61 1.81-3.61 3.21s-1.61 2.81-2.21 4.62c-.4 1.81-.6 3.71-.6 5.42s.8 5.22.8 5.22Zm57.8-27.9c3.21 0 6.22.6 8.63 1.81 2.41 1.2 4.82 2.81 6.62 4.82S170.2 24.39 171 27s1.4 5.62 1.4 8.83-.4 6.02-1.4 8.83-2.41 5.02-4.01 7.02-4.01 3.61-6.62 4.82-5.42 1.81-8.63 1.81-6.22-.6-8.63-1.81-4.82-2.81-6.42-4.82-3.21-4.41-4.01-7.02-1.4-5.62-1.4-8.83.4-6.02 1.4-8.83 2.41-5.02 4.01-7.02 4.01-3.61 6.42-4.82 5.42-1.81 8.63-1.81Zm0 36.73c1.81 0 3.61-.4 5.02-1s2.61-1.81 3.61-3.01 1.81-2.81 2.21-4.41c.4-1.81.8-3.61.8-5.62 0-2.21-.2-4.21-.8-6.02s-1.2-3.21-2.21-4.62c-1-1.2-2.21-2.21-3.61-3.01s-3.21-1-5.02-1-3.61.4-5.02 1c-1.4.8-2.61 1.81-3.61 3.01s-1.81 2.81-2.21 4.62c-.4 1.81-.8 3.61-.8 5.62 0 2.41.2 4.21.8 6.02.4 1.81 1.2 3.21 2.21 4.41s2.21 2.21 3.61 3.01c1.4.8 3.21 1 5.02 1Zm36.32 7.96-12.24-44.15h9.83l8.43 32.77h.4l8.23-32.77h9.83L200.3 58.04h-12.24Zm74.14-7.96c2.18 0 3.51-.6 3.51-.6 1.2-.6 2.01-1 2.81-1.81s1.4-1.81 1.81-2.81a13 13 0 0 0 .8-4.01V13.9h8.63v28.15c0 2.41-.4 4.62-1.4 6.62-.8 2.01-2.21 3.61-3.61 5.02s-3.41 2.41-5.62 3.21-4.62 1.2-7.02 1.2-5.02-.4-7.02-1.2c-2.21-.8-4.01-1.81-5.62-3.21s-2.81-3.01-3.61-5.02-1.4-4.21-1.4-6.62V13.9h8.63v26.95c0 1.61.2 3.01.8 4.01.4 1.2 1.2 2.21 2.01 2.81.8.8 1.81 1.4 2.81 1.81 0 0 1.34.6 3.51.6Zm34.22-36.18v18.92l15.65-18.92h10.82l-15.03 17.32 16.03 26.83h-10.21l-11.44-20.21-5.62 6.22v13.99h-8.83V13.9"></path>
+</svg>
+
+</a></div>    <h2 id="super-navigation-menu-heading" class="govuk-visually-hidden">
+      Navigation menu
+    </h2>
+
+
+    <div class="gem-c-layout-super-navigation-header__navigation-item">
+      <a class="gem-c-layout-super-navigation-header__navigation-item-link" href="/browse" hidden="hidden"><span class="gem-c-layout-super-navigation-header__navigation-item-link-inner">          Menu
+</span></a>
+      <button aria-controls="super-navigation-menu" aria-expanded="false" aria-label="Show navigation menu" class="gem-c-layout-super-navigation-header__navigation-top-toggle-button" data-text-for-hide="Hide navigation menu" data-text-for-show="Show navigation menu" data-toggle-desktop-group="top" data-toggle-mobile-group="top" data-ga4-event="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;text&quot;:&quot;Menu&quot;,&quot;index_section&quot;:1,&quot;index_section_count&quot;:2,&quot;section&quot;:&quot;Menu&quot;}" id="super-navigation-menu-toggle" type="button">
+        <span class="gem-c-layout-super-navigation-header__navigation-top-toggle-button-inner">Menu</span>
+</button>    </div>
+    <div id="super-navigation-menu" hidden="hidden" class="gem-c-layout-super-navigation-header__navigation-dropdown-menu">
+      <div class="govuk-grid-row gem-c-layout-super-navigation-header__navigation-items">
+
+
+          <div class="govuk-grid-column-two-thirds-from-desktop gem-c-layout-super-navigation-header__column--services-and-information">
+            <h3 class="govuk-heading-m gem-c-layout-super-navigation-header__column-header">
+              Services and information
+            </h3>
+            <ul class="gem-c-layout-super-navigation-header__navigation-second-items gem-c-layout-super-navigation-header__navigation-second-items--services-and-information">
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:1,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/benefits">Benefits</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:2,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/births-deaths-marriages">Births, death, marriages and care</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:3,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/business">Business and self-employed</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:4,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/childcare-parenting">Childcare and parenting</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:5,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/citizenship">Citizenship and living in the UK</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:6,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/justice">Crime, justice and the law</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:7,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/disabilities">Disabled people</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:8,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/driving">Driving and transport</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:9,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/education">Education and learning</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:10,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/employing-people">Employing people</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:11,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/environment-countryside">Environment and countryside</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:12,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/housing-local-services">Housing and local services</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:13,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/tax">Money and tax</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:14,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/abroad">Passports, travel and living abroad</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:15,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/visas-immigration">Visas and immigration</a>
+                    
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:1,&quot;index_link&quot;:16,&quot;index_section_count&quot;:3,&quot;index_total&quot;:16,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/working">Working, jobs and pensions</a>
+                    
+                  </li>
+            </ul>
+          </div>
+
+          <div class="govuk-grid-column-one-third-from-desktop gem-c-layout-super-navigation-header__column--government-activity">
+            <h3 class="govuk-heading-m gem-c-layout-super-navigation-header__column-header">
+              Government activity
+            </h3>
+            <ul class="gem-c-layout-super-navigation-header__navigation-second-items gem-c-layout-super-navigation-header__navigation-second-items--government-activity">
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:2,&quot;index_link&quot;:1,&quot;index_section_count&quot;:3,&quot;index_total&quot;:6,&quot;section&quot;:&quot;Government activity&quot;}" href="/government/organisations">Departments</a>
+                    <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Departments, agencies and public bodies</p>
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:2,&quot;index_link&quot;:2,&quot;index_section_count&quot;:3,&quot;index_total&quot;:6,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/news-and-communications">News</a>
+                    <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">News stories, speeches, letters and notices</p>
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:2,&quot;index_link&quot;:3,&quot;index_section_count&quot;:3,&quot;index_total&quot;:6,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/guidance-and-regulation">Guidance and regulation</a>
+                    <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Detailed guidance, regulations and rules</p>
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:2,&quot;index_link&quot;:4,&quot;index_section_count&quot;:3,&quot;index_total&quot;:6,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/research-and-statistics">Research and statistics</a>
+                    <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Reports, analysis and official statistics</p>
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:2,&quot;index_link&quot;:5,&quot;index_section_count&quot;:3,&quot;index_total&quot;:6,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/policy-papers-and-consultations">Policy papers and consultations</a>
+                    <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Consultations and strategy</p>
+                  </li>
+                  <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                    <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;index_section&quot;:2,&quot;index_link&quot;:6,&quot;index_section_count&quot;:3,&quot;index_total&quot;:6,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/transparency-and-freedom-of-information-releases">Transparency</a>
+                    <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Data, Freedom of Information releases and corporate reports</p>
+                  </li>
+            </ul>
+          </div>
+      </div>
+</div>    <div class="gem-c-layout-super-navigation-header__search-item">
+      <button id="super-search-menu-toggle" class="gem-c-layout-super-navigation-header__search-toggle-button" aria-controls="super-search-menu" aria-expanded="false" aria-label="Show search menu" data-text-for-hide="Hide search menu" data-text-for-show="Show search menu" data-toggle-mobile-group="top" data-toggle-desktop-group="top" data-ga4-event="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;header menu bar&quot;,&quot;text&quot;:&quot;Search&quot;,&quot;index_section&quot;:2,&quot;index_section_count&quot;:2,&quot;section&quot;:&quot;Search&quot;}" type="button">
+        <span class="govuk-visually-hidden">
+          Search GOV.UK
+        </span>
+        
+<svg class="gem-c-layout-super-navigation-header__search-toggle-button-link-icon" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <circle cx="12.0161" cy="11.0161" r="8.51613" stroke="currentColor" stroke-width="3"></circle>
+  <line x1="17.8668" y1="17.3587" x2="26.4475" y2="25.9393" stroke="currentColor" stroke-width="3"></line>
+</svg>
+
+        <span aria-hidden="true" class="gem-c-layout-super-navigation-header__navigation-top-toggle-close-icon">
+          ×
+        </span>
+</button>
+      <a class="gem-c-layout-super-navigation-header__search-item-link" href="/search" hidden="hidden">
+        <span class="govuk-visually-hidden">
+          Search GOV.UK
+        </span>
+        
+<svg class="gem-c-layout-super-navigation-header__search-item-link-icon" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <circle cx="12.0161" cy="11.0161" r="8.51613" stroke="currentColor" stroke-width="3"></circle>
+  <line x1="17.8668" y1="17.3587" x2="26.4475" y2="25.9393" stroke="currentColor" stroke-width="3"></line>
+</svg>
+
+</a>    </div>
+    <div id="super-search-menu" hidden="hidden" class="gem-c-layout-super-navigation-header__navigation-dropdown-menu">
+      <div class="gem-c-layout-super-navigation-header__search-container gem-c-layout-super-navigation-header__search-items">
+        <h3 class="govuk-visually-hidden">
+          Search
+        </h3>
+        <div class="govuk-grid-row">
+          <div class="govuk-grid-column-full">
+            <form class="gem-c-layout-super-navigation-header__search-form" id="search" data-module="ga4-search-tracker" data-ga4-search-type="header menu bar" data-ga4-search-url="/search/all" data-ga4-search-section="Search GOV.UK" data-ga4-search-index-section="3" data-ga4-search-index-section-count="3" action="/search/all" method="get" role="search" aria-label="Site-wide" data-ga4-search-tracker-module-started="true">
+              <div class="gem-c-search-with-autocomplete gem-c-search-with-autocomplete--large govuk-!-margin-bottom-0" data-module="gem-search-with-autocomplete" data-source-url="https://www.gov.uk/api/search/autocomplete.json" data-source-key="suggestions" data-gem-search-with-autocomplete-module-started="true">
+  <div data-module="gem-toggle-input-class-on-focus" class="gem-c-search govuk-!-display-none-print gem-c-search--large gem-c-search--on-white gem-c-search--separate-label govuk-!-margin-bottom-0" data-gem-toggle-input-class-on-focus-module-started="true">
+    <label for="search-main-24968c9c" class="govuk-label govuk-label--m gem-c-layout-super-navigation-header__search-label--large-navbar">Search GOV.UK</label>
+  <div class="gem-c-search__item-wrapper">
+    <div class="js-search-input-wrapper">
+      
+    <div class="gem-c-search-with-autocomplete__wrapper"><div class="gem-c-search-with-autocomplete__status" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin-bottom: -1px; margin-right: -1px; overflow: hidden; padding: 0px; position: absolute; white-space: nowrap; width: 1px;"><div id="search-main-24968c9c__status--A" role="status" aria-atomic="true" aria-live="polite"></div><div id="search-main-24968c9c__status--B" role="status" aria-atomic="true" aria-live="polite"></div></div><input aria-describedby="search-main-24968c9c__assistiveHint" aria-expanded="false" aria-controls="search-main-24968c9c__listbox" aria-autocomplete="list" autocomplete="off" class="gem-c-search-with-autocomplete__input gem-c-search-with-autocomplete__input--default gem-c-search__item gem-c-search__input js-class-toggle" id="search-main-24968c9c" name="keywords" placeholder="" type="search" role="combobox"><ul aria-labelledby="search-main-24968c9c" id="search-main-24968c9c__listbox" role="listbox" class="gem-c-search-with-autocomplete__menu gem-c-search-with-autocomplete__menu--inline gem-c-search-with-autocomplete__menu--hidden"></ul><span id="search-main-24968c9c__assistiveHint" style="display: none;">When search suggestions are available use up and down arrows to review and enter to select. Touch device users, explore by touch or with swipe gestures.</span></div></div>
+    <div class="gem-c-search__item gem-c-search__submit-wrapper">
+      <button class="gem-c-search__submit" type="submit" enterkeyhint="search">
+        Search
+        
+<svg class="gem-c-search__icon" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <circle cx="12.0161" cy="11.0161" r="8.51613" stroke="currentColor" stroke-width="3"></circle>
+  <line x1="17.8668" y1="17.3587" x2="26.4475" y2="25.9393" stroke="currentColor" stroke-width="3"></line>
+</svg>
+
+</button>    </div>
+  </div>
+</div>
+</div>
+</form>          </div>
+        </div>
+      </div>
+</div>  </nav>
+</div>
+</header>
+
+    
+
+
+      
+  
+
+  <div class="govuk-width-container">
+
+      
+<div class="gem-c-contextual-breadcrumbs">
+    <div class="govuk-!-display-none-print">
+      
+<script type="application/ld+json">
+  {
+  "@context": "http://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "name": "Home",
+        "@id": "https://www.gov.uk/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "name": "Health and social care",
+        "@id": "https://www.gov.uk/health-and-social-care"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "name": "COVID-19",
+        "@id": "https://www.gov.uk/coronavirus"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "name": "Support for businesses and self-employed people during COVID-19",
+        "@id": "https://www.gov.uk/coronavirus"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "name": "Funding and support for businesses during COVID-19",
+        "@id": "https://www.gov.uk/coronavirus"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "name": "COVID-19 loan guarantee schemes repayment data: March 2026",
+        "@id": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026"
+      }
+    }
+  ]
+}
+</script>
+
+<nav data-module="ga4-link-tracker" aria-label="Breadcrumb" class="gem-c-breadcrumbs govuk-breadcrumbs govuk-breadcrumbs--collapse-on-mobile" data-ga4-link-tracker-module-started="true">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;breadcrumb&quot;,&quot;index_link&quot;:&quot;1&quot;,&quot;index_total&quot;:&quot;6&quot;}" class="govuk-breadcrumbs__link" href="/">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;breadcrumb&quot;,&quot;index_link&quot;:&quot;2&quot;,&quot;index_total&quot;:&quot;6&quot;}" class="govuk-breadcrumbs__link" href="/health-and-social-care">Health and social care</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;breadcrumb&quot;,&quot;index_link&quot;:&quot;3&quot;,&quot;index_total&quot;:&quot;6&quot;}" class="govuk-breadcrumbs__link" href="/coronavirus">COVID-19</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;breadcrumb&quot;,&quot;index_link&quot;:&quot;4&quot;,&quot;index_total&quot;:&quot;6&quot;}" class="govuk-breadcrumbs__link" href="/coronavirus">Support for businesses and self-employed people during COVID-19</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;breadcrumb&quot;,&quot;index_link&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;6&quot;}" class="govuk-breadcrumbs__link" href="/coronavirus">Funding and support for businesses during COVID-19</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;breadcrumb&quot;,&quot;index_link&quot;:&quot;6&quot;,&quot;index_total&quot;:&quot;6&quot;}" class="govuk-breadcrumbs__link" href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026">COVID-19 loan guarantee schemes repayment data: March 2026</a>
+        </li>
+  </ol>
+</nav>
+    </div>
+</div>
+
+    
+
+    
+
+    <main id="content" class="govuk-main-wrapper  ">
+      <span id="Top"></span>
+      
+  <div class="publication-external">
+    <ul class="organisation-logos">
+        <li class="organisation-logos__logo">
+          
+<div class="gem-c-organisation-logo brand--department-for-business-trade">
+    <a class="gem-c-organisation-logo__container gem-c-organisation-logo__link gem-c-organisation-logo__crest gem-c-organisation-logo__crest--dbt brand__border-color" href="/government/organisations/department-for-business-and-trade">
+      <span class="gem-c-organisation-logo__name">Department for<br>Business &amp; Trade</span>
+</a></div>
+        </li>
+        <li class="organisation-logos__logo">
+          
+<div class="gem-c-organisation-logo brand--department-for-business-trade">
+    <a class="gem-c-organisation-logo__container gem-c-organisation-logo__link brand__border-color" href="/government/organisations/british-business-bank">
+      <span class="gem-c-organisation-logo__name">British<br>Business<br>Bank</span>
+</a></div>
+        </li>
+    </ul>
+  </div>
+
+  <header class="gem-c-inverse-header gem-c-inverse-header--html-publication-header govuk-!-padding-top-6 govuk-!-padding-bottom-6" dir="ltr">
+    
+  
+<div class="gem-c-heading  gem-c-heading--inverse govuk-!-margin-bottom-0">
+      <span class="govuk-caption-xl gem-c-heading__context">
+    Transparency data
+  </span>
+
+
+  <h1 class="gem-c-heading__text govuk-heading-xl">
+    COVID-19 loan guarantee schemes repayment data: March 2026
+</h1></div>
+
+    <p class="gem-c-inverse-header__subtext">Updated 5 June 2026</p>
+</header>
+
+
+
+
+<div id="contents">
+  <div class="govuk-grid-row gem-print-columns-none">
+      <div class="govuk-grid-column-one-quarter-from-desktop contents-list-container">
+          <nav data-module="ga4-link-tracker" aria-label="Contents" class="gem-c-contents-list govuk-!-margin-bottom-4" data-ga4-link-tracker-module-started="true">
+    <h2 class="gem-c-contents-list__title">
+      Contents
+</h2>
+    <ol class="gem-c-contents-list__list">
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:1}" href="#headline-figures"><span class="gem-c-contents-list__number">1. </span><span class="gem-c-contents-list__numbered-text">Headline figures</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:2}" href="#reduction-in-guarantee-obligations"><span class="gem-c-contents-list__number">2. </span><span class="gem-c-contents-list__numbered-text">Reduction in guarantee obligations</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:3}" href="#bounce-back-loan-scheme-bbls-performance-data"><span class="gem-c-contents-list__number">3. </span><span class="gem-c-contents-list__numbered-text">Bounce Back Loan Scheme (BBLS) performance data</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:4}" href="#coronavirus-business-interruption-loan-scheme-cbils-performance-data"><span class="gem-c-contents-list__number">4. </span><span class="gem-c-contents-list__numbered-text">Coronavirus Business Interruption Loan Scheme (CBILS) performance data</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:5}" href="#coronavirus-large-business-interruption-loan-scheme-clbils-performance-data"><span class="gem-c-contents-list__number">5. </span><span class="gem-c-contents-list__numbered-text">Coronavirus Large Business Interruption Loan Scheme (CLBILS) performance data</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:6}" href="#notes-on-suspected-fraud-reporting"><span class="gem-c-contents-list__number">6. </span><span class="gem-c-contents-list__numbered-text">Notes on suspected fraud reporting</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:7}" href="#data-tables"><span class="gem-c-contents-list__number">7. </span><span class="gem-c-contents-list__numbered-text">Data tables</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:8}" href="#definitions"><span class="gem-c-contents-list__number">8. </span><span class="gem-c-contents-list__numbered-text">Definitions</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered">
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link="{&quot;event_name&quot;:&quot;select_content&quot;,&quot;section&quot;:&quot;Contents&quot;,&quot;type&quot;:&quot;contents list&quot;,&quot;index_total&quot;:9,&quot;index_link&quot;:9}" href="#limitations-and-further-considerations"><span class="gem-c-contents-list__number">9. </span><span class="gem-c-contents-list__numbered-text">Limitations and further considerations</span></a>
+        </li>
+    </ol>
+</nav>
+
+        <div class="gem-c-print-link govuk-!-display-none-print govuk-!-margin-bottom-6">
+    <button class="govuk-link gem-c-print-link__button" data-module="print-link" data-print-link-module-started="true">Print this page</button>
+</div>
+      </div>
+
+    <div class="print-metadata">
+      <p>
+  <img class="print-metadata__licence" src="/assets/frontend/open-government-licence-min-93b6a51b518ff99714a1aa2a7d2162735c155ec3cb073c75fb88b2a332fa83d3.png">
+</p>
+<p>
+  © Crown copyright 2026
+</p>
+<p>
+  This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3">nationalarchives.gov.uk/doc/open-government-licence/version/3</a> or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email: <a href="mailto:psi@nationalarchives.gov.uk">psi@nationalarchives.gov.uk</a>.
+</p>
+<p>
+  Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
+</p>
+<p>
+  This publication is available at https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026
+</p>
+
+    </div>
+
+    <div class="govuk-grid-column-three-quarters-from-desktop contents-container">
+      <div class="gem-c-govspeak-html-publication">
+  <div data-module="govspeak" class="gem-c-govspeak govuk-govspeak gem-c-govspeak--direction-ltr govuk-!-margin-bottom-0" data-govspeak-module-started="true">
+    
+    
+        <div class="govspeak"><p>This publication is the quarterly performance update on the COVID-19 loan guarantee schemes, inclusive of:</p>
+
+<ul>
+  <li>the Bounce Back Loans Scheme (<abbr title="Bounce Back Loan Scheme">BBLS</abbr>)</li>
+  <li>the Coronavirus Business Interruption Loan Scheme (<abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>)</li>
+  <li>the Coronavirus Large Business Interruption Loan Scheme (<abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>)</li>
+</ul>
+
+<p>Data points are aligned across schemes, with lender-level data on all portfolios. Scheme-level data is also available in the aggregated totals included in the tables.</p>
+
+<p>As part of the government’s ongoing commitment to provide transparency on scheme performance, supplemental data is included on guarantee removals and additional activities that reduce the taxpayer obligations under scheme guarantees.</p>
+
+<p><a rel="external" href="https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods">Data tables</a> (1 to 12, ODS file, 62 KB) are available in downloadable format along with notes. When reviewing the data, please refer to the definitions and limitations included in the publication to enable a meaningful evaluation.</p>
+
+<h2 id="headline-figures">1. Headline figures</h2>
+
+<p>These are aggregated figures across all schemes.</p>
+
+<ul>
+  <li>£76.84 billion: the total drawn value</li>
+  <li>£5.54 billion: the outstanding balance of total drawn loans making payments on schedule</li>
+  <li>£30.65 billion: the amount that has been fully repaid by borrowers</li>
+  <li>£0.72 billion: the outstanding balance of loans in arrears that have not yet progressed to defaulted</li>
+  <li>£0.18 billion: the outstanding balance of loans defaulted that have not yet progressed to claimed</li>
+  <li>£0.20 billion: the outstanding balance of loans claimed that have not yet progressed to settled</li>
+  <li>£12.98 billion: the total settled amount (the amount paid out to lenders under all schemes’ Guarantee Agreements)</li>
+  <li>£26.58 billion: outstanding balance reduction (see appropriate paragraph for detailed explanation)</li>
+  <li>£1.94 billion: the total drawn value flagged by lenders as suspected fraud* (<abbr title="Bounce Back Loan Scheme">BBLS</abbr> and <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>)</li>
+  <li>
+<abbr title="Bounce Back Loan Scheme">BBLS</abbr> accounts for the majority of the COVID-19 loan schemes, by both volume and total value of loans</li>
+</ul>
+
+<p>(See Table 1, Table 6 and Table 10 for lender-level details of outstanding balances and final amounts for <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>, respectively).</p>
+
+<p>*There are no <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans subject to the guarantee that have been flagged as suspected fraud by lenders.</p>
+
+<h2 id="reduction-in-guarantee-obligations">2. Reduction in guarantee obligations</h2>
+<p>As the scheme portfolios are maturing, there is a degree of reduction in the schemes’ guarantee obligations. The contributory factors are reported in 2 data set categorisations as follows.</p>
+
+<h3 id="outstanding-balance-reduction">2.1 Outstanding balance reduction</h3>
+<p>To date, the outstanding balance of total drawn loans has reduced by £26.58 billion with a corresponding reduction in obligations under the schemes’ guarantees. Reasons for this reduction include:</p>
+
+<ul>
+  <li>standard repayments as per the loan’s repayment plan</li>
+  <li>recoveries made prior to a claim</li>
+  <li>one-off lump sum overpayments</li>
+  <li>claimed and settled <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> facilities only, the 20% of the outstanding balance that was not guaranteed and therefore not paid by government</li>
+  <li>other ad-hoc payments that have reduced the outstanding balance of the loans</li>
+</ul>
+
+<p>There is no obligation for lenders to report standard repayments until a facility is in arrears or defaults. Consequently, reductions in outstanding balances are calculated based on term, drawn value, arrears and whether any forbearance measures have been agreed such as Pay As You Grow. Loans amortise at different rates and the standard repayment plans will vary.</p>
+
+<h3 id="guarantee-removals">2.2 Guarantee removals</h3>
+<p>Guarantee removals most frequently occur when lenders, either through their own processes or in discussion with British Business Bank, identify issues within their portfolio of scheme facilities. Issues can include matters such as data entry errors or where the lender wishes to voluntarily remove the facility from guarantee cover for other reasons. Where specific facilities are identified, each facility is reviewed and, where that facility has been settled, the payment claim that has been paid by the guarantor (together with the relevant Business Interruption Payment (<abbr title="Business Interruption Payment">BIP</abbr>) or Scheme Lender Fee, or both, where appropriate) is refunded by the lender accordingly.</p>
+
+<p>As at 31 March 2026, the government guarantee has been removed from 14,757 loans to a total value of £1.16 billion with the following breakdown for each scheme:</p>
+
+<ul>
+  <li>
+<abbr title="Bounce Back Loan Scheme">BBLS</abbr> – the government guarantee has been removed from 14,121 loans to a total value of £499.68 million</li>
+  <li>
+<abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> – the government guarantee has been removed from 622 loans to a total value of £155.7 million</li>
+  <li>
+<abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> – the government guarantee has been removed from 14 loans to a total value of £504.72 million</li>
+</ul>
+
+<p>As at 31 March 2026, the government guarantee has been removed for the following reasons:</p>
+
+<ul>
+  <li>lender discussion – the government guarantee has been removed from 7,639 loans to a total value of £737.62 million</li>
+  <li>data entry error – the government guarantee has been removed from 7,118 loans to a total value of £422.48 million</li>
+</ul>
+
+<p>Guarantee removal values and volumes can and do fluctuate; guarantees can be retrospectively removed or added at any given time. All amendments are processed in accordance with British Business Bank and scheme governance requirements.</p>
+
+<p>It is important to note that the number and value of loans removed from guarantee represents the gross figure, before any data corrections have been made and re-entered on the scheme portal. As such, this does not equate to the value of the reduction in taxpayer liability. The nature in which the removals data is entered onto the scheme portal is such that it is not possible to identify the net figure.</p>
+
+<h2 id="bounce-back-loan-scheme-bbls-performance-data">3. Bounce Back Loan Scheme (<abbr title="Bounce Back Loan Scheme">BBLS</abbr>) performance data</h2>
+<p>Businesses have drawn a total of £46.47 billion (see Table 3). 66.33% of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> facilities by volume are either fully repaid (19.38% – up from 17.89% in the last quarterly publication) or on schedule (46.95% – down from 48.99% in the last quarterly publication). 3.87% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.70% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 28.29% of the total <abbr title="Bounce Back Loan Scheme">BBLS</abbr> facilities by volume (see Table 2 and Figure 1).</p>
+
+<p>Lenders have flagged £1.88 billion of the £46.47 billion of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> drawn value as suspected fraud (see Table 3). The data shows that, of the £11.82 billion total settled amount as at 31 March 2026, £1.58 billion has been paid out to lenders against loans with a suspected fraud flag (see Table 4). Since fraudulent loans are likely to be among the first to default, it is assumed that the proportion of guarantee claims linked to loans with a suspected fraud flag should decline as the scheme matures, although this will only become apparent over time.</p>
+
+<h4 id="figure-1-furthest-life-event-reached-by-volume-percentage-of-facilities--bbls">Figure 1: Furthest life event reached by volume (percentage of facilities) – <abbr title="Bounce Back Loan Scheme">BBLS</abbr>
+</h4>
+
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/69fb467acd2e0e8b5b20b1d4/Chart_1.svg" alt=""></div></figure>
+
+<h4 id="notes-on-figure-1">Notes on Figure 1</h4>
+<p>Fully repaid is the final life event, but is displayed first in this figure for readability.</p>
+
+<p>Figure 1 shows the volume of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan-level data from lenders, which reports the status of each loan – rather than the value of the loans (where, there may be small discrepancies in the total depending on the precise payment status of the loans).</p>
+
+<h3 id="pay-as-you-grow-payg">3.1 Pay As You Grow (PAYG)</h3>
+<p>37.17% of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> businesses have used one or more of the Pay As You Grow options offered under the scheme (up from 37.04%  since the last quarterly publication). These options give greater flexibility to businesses that wish to manage their loan repayments more effectively by offering a variety of options to structure their repayments (see Table 5).</p>
+
+<h2 id="coronavirus-business-interruption-loan-scheme-cbils-performance-data">4. Coronavirus Business Interruption Loan Scheme (<abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>) performance data:</h2>
+<p>Businesses have drawn a total of £25.83 billion (see Table 8). 87.38% of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> facilities by volume are either fully repaid (64.55% – up from 60.40% in the last quarterly publication) or on schedule (22.82% – down from 27.23% in the last quarterly publication). 0.97% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.42% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 10.94% of the total <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> facilities by volume (see Table 7 and Figure 2).</p>
+
+<p>Lenders have flagged £0.06 billion of the £25.83 billion of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> drawn value as suspected fraud (see Table 8). The data shows that, of the £1.11 billion total settled amount as at 31 March 2026, £0.03 billion has been paid out to lenders against loans with a suspected fraud flag (see Table 9).</p>
+
+<h4 id="figure-2-furthest-life-event-reached-by-volume-percentage-of-facilities--cbils">Figure 2: Furthest life event reached by volume (percentage of facilities) – <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>
+</h4>
+
+<h5 id="lenders-with-more-than-4000-facilities">Lenders with more than 4,000 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b784f56856fd11c0b0b6/Chart_2.svg" alt=""></div></figure>
+
+<h5 id="lenders-with-201-to-4000-facilities">Lenders with 201 to 4,000 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b792f56856fd11c0b0b7/Chart_3.svg" alt=""></div></figure>
+
+<h5 id="lenders-with-76-to-200-facilities">Lenders with 76 to 200 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b79c8e85b4e5346abfd8/Chart_4.svg" alt=""></div></figure>
+
+<h5 id="lenders-with-26-to-75-facilities">Lenders with 26 to 75 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b7a756960b0542c0b0b2/Chart_5.svg" alt=""></div></figure>
+
+<h4 id="lenders-with-fewer-than-26-facilities">Lenders with fewer than 26 facilities</h4>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b7b08e85b4e5346abfd9/Chart_6.svg" alt=""></div></figure>
+
+<h4 id="notes-on-figure-2">Notes on Figure 2</h4>
+<p>Fully repaid is the final life event, but is displayed first in this figure for readability.</p>
+
+<p>Figure 2 shows the volume of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan-level data from lenders, which reports the status of each loan – rather than the value of the loans (where, there may be small discrepancies in the total depending on the precise payment status of the loans).</p>
+
+<h2 id="coronavirus-large-business-interruption-loan-scheme-clbils-performance-data">5. Coronavirus Large Business Interruption Loan Scheme (<abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>) performance data</h2>
+<p>Businesses have drawn a total of £4.54 billion (see Table 12). 97.36% of <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> facilities by volume are either fully repaid (96.39% – up from 96.11% in the last quarterly publication) or on schedule (0.97% – down from 1.25% in the last quarterly publication). 0.28% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.14% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 2.22% of the total <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> facilities by volume (see Table 11 and Figure 3).</p>
+
+<p>There are no <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans subject to the guarantee that have been flagged as suspected fraud by lenders.</p>
+
+<h4 id="figure-3-furthest-life-event-reached-by-volume-percentage-of-facilities--clbils">Figure 3: Furthest life event reached by volume (percentage of facilities) – <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>
+</h4>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/69fb46c0cd2e0e8b5b20b1d6/Chart_7.svg" alt=""></div></figure>
+
+<h4 id="notes-on-figure-3">Notes on Figure 3</h4>
+<p>Fully repaid is the final life event, but is displayed first in this figure for readability.</p>
+
+<p>Figure 3 shows the volume of <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan level data from lenders which reports the status of each loan – rather than the value of the loans (where,  there may be small discrepancies in the total depending on the precise payment status of the loans).</p>
+
+<h2 id="notes-on-suspected-fraud-reporting">6. Notes on suspected fraud reporting</h2>
+<p>The figures presented in this publication are indicative levels of suspected fraud identified as at 31 March 2026. These data points are reliant on lenders’ fraud tolerance thresholds. A loan facility is marked as suspected fraud where a lender has determined that there are sufficient grounds to suspect that fraud may have occurred, and further investigation is warranted.</p>
+
+<p>Lenders are continually adapting their processes for identifying and combatting fraud to counter new methods employed by bad actors. As such, figures for suspected fraud will vary from quarter to quarter, both for individual lenders and the overall schemes.</p>
+
+<p>It is important to note that ‘suspected fraud’ will not necessarily equate to actual fraud in the scheme and the marking of a loan as ‘suspected fraud’ within the scheme portal does not necessarily mean that there has been any proven wrongdoing on the part of the borrower. Lenders are not law enforcement agencies or investigatory organisations. Ultimately it is for law enforcement and the courts to determine if fraud has been committed.</p>
+
+<h2 id="data-tables">7. Data tables</h2>
+<p>The <a rel="external" href="https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods">data tables for COVID-19 loan guarantee schemes</a> are published alongside the release.</p>
+
+<h2 id="definitions">8. Definitions</h2>
+
+<h3 id="loan-values">8.1 Loan values</h3>
+
+<p>The value for:</p>
+
+<ul>
+  <li>‘claimed’ is the amount claimed under the guarantee</li>
+  <li>‘settled’ is the amount paid out under the guarantee</li>
+  <li>‘fully repaid’ is the full loan amount</li>
+  <li>all other life events is the outstanding balance</li>
+</ul>
+
+<h3 id="other-definitions">8.2 Other definitions</h3>
+
+<h4 id="arrears">Arrears</h4>
+<p>Loans with missed repayments are deemed to be in arrears. Loans are tracked in 30, 60 and 90-day cohorts by lenders to manage risk. Lenders report monthly arrears updates through the scheme portal on a ‘best endeavours’ basis. Some lenders submit arrears via the automated (API) functionality in the scheme portal, but it is not always possible for smaller lenders to integrate with this functionality so arrears are sometimes entered manually. Loans in arrears that have moved to a later life cycle stage (such as defaulted) will be reported in the later life cycle stage but may still carry arrears. At the time of this event occurring, this is an actual balance, and not estimated.</p>
+
+<h4 id="claimed">Claimed</h4>
+<p>The lender has submitted a claim under the guarantee. Loans sit in the claimed status while British Business Bank awaits/processes the invoice for the claim and runs relevant checks. Under the terms of the guarantee, lenders may submit claims quarterly and then the claim must be paid within 30 days of receipt of the claims invoice.</p>
+
+<h4 id="claimed-value-reason-fraud">Claimed value (reason fraud)</h4>
+<p>This indicates suspected fraud at the time of submitting a claim. Not all these facilities will materialise as actual fraud. Lenders give a reason for a claim being made when they submit a claim on the guarantee. Currently, there are only 2 reasons a lender can provide for submitting a claim – either credit loss or fraud. This is separate to the process of marking a loan as suspected fraud and lenders cannot change the reason for a claim being made once the claim is settled. This value is the amount claimed under the respective guarantee agreement for all loans that have had a claim made where the claim reason is fraud.</p>
+
+<h4 id="defaulted">Defaulted</h4>
+<p>Loans where the lender has issued a formal demand to the borrower. At the time of this occurring, this is an actual balance, and not estimated.</p>
+
+<h4 id="drawn-value">Drawn value</h4>
+<p>The total loan amount for loans which have been drawn down by the borrower.</p>
+
+<h4 id="facility-or-facilities">Facility or facilities</h4>
+<p>Refers to a COVID-19 Loan Scheme facility or facilities, being either a term loan facility, a revolving credit facility, an invoice finance facility, or an asset finance facility (as applicable) made available by an accredited lender to a borrower.</p>
+
+<h4 id="fully-repaid">Fully repaid</h4>
+<p>The facility is considered closed as there is no outstanding balance guaranteed, this may be due to the scheme facility being fully repaid or due to the lender disclaiming the guarantee.</p>
+
+<h4 id="guarantee-removals--lender-discussion">Guarantee removals – lender discussion</h4>
+<p>Guarantee removals in this category can be attributed to ongoing discussion between British Business Bank and lenders. The rationale for guarantee removal includes:</p>
+
+<ul>
+  <li>failure to comply with the terms of the Guarantee Agreement</li>
+  <li>voluntary removal by a lender (for example, following negotiations with British Business Bank or due to a lender’s internal processes)</li>
+</ul>
+
+<p>While the lender is still required to abide by the agreement with the borrower and adhere to all regulatory requirements, the guarantee removal results in no further liability to the taxpayer for the original guaranteed portion of the facility.</p>
+
+<h4 id="guarantee-removals--data-entry-error">Guarantee removals – data entry error</h4>
+<p>Lenders continuously upload data into the British Business Bank scheme portal. On occasion data errors occur. Guarantee removals in this category occur when:</p>
+
+<ul>
+  <li>a lender has mistakenly uploaded the same facility more than once into the British Business Bank scheme portal</li>
+  <li>a lender has mistakenly entered incorrect facility details that cannot be easily rectified in the scheme portal due to strict data checks and controls</li>
+</ul>
+
+<p>Once identified, the duplicated or incorrect data is removed from the scheme portal. If necessary, corrected data is then re-entered onto the scheme portal. Only the value of the original or the correct facility remains guaranteed.</p>
+
+<h4 id="loan">Loan</h4>
+<p>Includes term loan facilities only for <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, but for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> this also includes, for certain lenders, revolving credit, asset finance and invoice finance facilities.</p>
+
+<h4 id="on-schedule">On schedule</h4>
+<p>The loan is being repaid as expected, including loans for which repayment is not yet due. The government paid a Business Interruption Payment (<abbr title="Business Interruption Payment">BIP</abbr>) to cover the first 12 months of interest due on a <abbr title="Bounce Back Loan Scheme">BBLS</abbr> loan. For <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, monthly principal repayments were not due to commence until the end of the 12-month period.</p>
+
+<p>The government also paid a <abbr title="Business Interruption Payment">BIP</abbr> for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> which covered the first 12 months of interest and upfront fees on the facility. There were no features similar to <abbr title="Bounce Back Loan Scheme">BBLS</abbr> in <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> in relation to 12-month payment holidays for monthly principal payments.</p>
+
+<h4 id="outstanding-balance">Outstanding balance</h4>
+<p>When used to describe facilities on schedule, for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> this is the remaining principal balance of the facilities. This figure is provided by lenders on a monthly basis until a facility defaults or is fully repaid. For <abbr title="Bounce Back Loan Scheme">BBLS</abbr> this is a projected figure based on the amortisation profile of individual facilities. It uses existing data points to identify the remaining facility value but is limited due to some data not being available.</p>
+
+<h4 id="of-drawn-value">% of drawn value</h4>
+<p>A lender’s total drawn value as a percentage of total drawn value in the scheme.</p>
+
+<h4 id="scheme-portal">Scheme portal</h4>
+<p>The database hosted by British Business Bank as part of its role in administering the schemes. It is used by all accredited scheme lenders to report on guaranteed loans and make claims under the Guarantee Agreement. The reporting requirements have evolved over time. The portal is updated at various points in a loan life cycle as reported by lenders.</p>
+
+<p>The scheme portal is the system of record for all facilities delivered through the COVID-19 debt guarantee schemes (which includes <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>). Under the terms of the Guarantee Agreements, accredited lenders must submit facility-level data into the portal on a periodic basis to allow British Business Bank to track the exposure of His Majesty’s Government (HMG) to the portfolio.</p>
+
+<h4 id="settled">Settled</h4>
+<p>Settlement has been made following a lender making a claim. Once the guarantee claim is processed and payment is released, the loan is marked as settled on the scheme portal.</p>
+
+<p>80% of the drawn value for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> is guaranteed, compared to 100% of the drawn value of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> (in each case minus any payments and recoveries made in respect of the loan). The guarantee covers interest for <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> and for the revolving credit and invoice finance variants of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>. All businesses remain responsible for repaying their loans under the schemes and are fully liable for the debt before, as well as after, a claim is made on the guarantee.</p>
+
+<h4 id="suspected-fraud">Suspected fraud</h4>
+<p>Drawn facilities which are currently flagged as suspected fraud by lenders. This flag can be added or removed by lenders at any point, and only the latest position can be provided. Suspected fraud value is a subset of the drawn value.</p>
+
+<h4 id="suspected-fraud-value">Suspected fraud value</h4>
+<p>Value of drawn loans which are currently flagged as suspected fraud by lenders.</p>
+
+<h2 id="limitations-and-further-considerations">9. Limitations and further considerations</h2>
+<p>The following should be considered in relation to the data:</p>
+
+<ul>
+  <li>data is as at 31 March 2026, unless otherwise stated, and extracted on 17 April 2026, from the information continuously submitted to the scheme portal by accredited scheme lenders; the accuracy of the data in the scheme portal is dependent on lenders submitting accurate and timely data and the data is not real-time</li>
+  <li>the terms of and the timing of the <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>, and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> was exceptional and may not be representative of the lenders’ risk appetites, their general loan credit quality, or their default experience on their business-as-usual lending</li>
+  <li>given the size of the <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>, the large numbers of loans, and the speed at which they were offered and drawn down, data being collected remains fluid and subject to refining and correction over time</li>
+  <li>the timing and level of claims made under the guarantee will vary according to a lender’s business model and the characteristics of their customers (for example, repayment options offered, age of businesses, whether <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> or <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans were offered to new customers or only the lender’s existing customers)</li>
+  <li>the scale of the schemes means some lenders were more advanced than others in operationalising their claims and recoveries processes, which could have led to figures being distorted initially but this will stabilise over time; lenders may submit guarantee claims quarterly in line with the terms of the guarantee</li>
+  <li>lenders report arrears at different stages in a loan life cycle; what one lender may report as arrears another lender may not (for example some lenders will only report arrears at 90 days past due while others report arrears at 31 days past due); as such, comparisons should not be drawn from arrears data</li>
+  <li>the Guarantee Agreements do not prescribe when a lender should serve demand on a borrower; this means that some lenders’ defaults will appear higher than others, but this may be because of their approach to the timing (among other things) as opposed to an indication of borrower behaviour or any overall management issues of their book</li>
+  <li>claims on the guarantee may subsequently benefit from recovery receipts achieved at a later date (which are not reflected in the figures in this release), in which case the net cost to government would reduce; all borrowers remain liable to repay the debt after a claim has been made under the <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> Guarantee Agreements</li>
+  <li>for the <abbr title="Bounce Back Loan Scheme">BBLS</abbr> portfolio lenders may have responsibly fulfilled scheme requirements but still experience a high comparative level of borrower defaults given the relaxation of credit or affordability checks</li>
+  <li>the number of loans claimed, and value, is not necessarily related to the amount of fraud in a lender’s portfolio</li>
+  <li>all data excludes loans where a scheme guarantee has been removed and the facility is no longer covered by a scheme</li>
+</ul>
+
+<p>British Business Bank periodically carries out assurance reviews on the lenders for compliance with the scheme Guarantee Agreements. The assurance programme includes assurance reviews of lenders’ submissions to the scheme portal. However, British Business Bank does not verify the data in the scheme portal against the data in the lender’s systems (the ‘source data’) on a real time basis. The accuracy of the reported data in this publication is therefore dependent on accredited scheme lenders reporting the source data they hold on their systems into the scheme portal in a timely and accurate manner. British Business Bank and the Department for Business and Trade can therefore make no warranties as to whether the source data has been reported accurately.</p>
+
+<p>Any party choosing to rely on the data detailed in this release (or any part of it) does so at its own risk. To the fullest extent permitted by law, neither British Business Bank nor the Department for Business and Trade assumes any responsibility or liability to any other party in respect of this data.</p>
+
+<p>The data presented here will be refreshed quarterly and the next release in late summer 2026 will include data as at 30 June 2026.</p>
+
+<h3 id="further-information">9.1 Further information</h3>
+<p>Further information on <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> is available on the <a rel="external" href="https://www.british-business-bank.co.uk/">British Business Bank website</a>.</p>
+
+</div>
+
+
+</div></div>
+    </div>
+  </div>
+
+  <div class="govuk-grid-row back-to-top-wrapper">
+    
+<a class="govuk-link gem-c-back-to-top-link govuk-!-display-none-print" href="#contents">
+    <svg class="gem-c-back-to-top-link__icon" xmlns="http://www.w3.org/2000/svg" width="13" height="17" viewBox="0 0 13 17" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M6.5 0L0 6.5 1.4 8l4-4v12.7h2V4l4.3 4L13 6.4z"></path>
+    </svg>
+    Back to top
+</a>
+  </div>
+</div>
+
+    </main>
+  </div>
+
+  
+
+
+      <div class="govuk-width-container">
+          
+<div data-module="feedback ga4-event-tracker" class="gem-c-feedback govuk-!-display-none-print" data-feedback-module-started="true" data-ga4-event-tracker-module-started="true">
+  
+<div class="gem-c-feedback__prompt gem-c-feedback__js-show js-prompt" tabindex="-1">
+  <div class="gem-c-feedback__prompt-content">
+    <div class="gem-c-feedback__prompt-questions js-prompt-questions">
+      <div class="gem-c-feedback__prompt-question-answer">
+        <h2 class="gem-c-feedback__prompt-question">Is this page useful?</h2>
+        <ul class="gem-c-feedback__option-list">
+          <li class="gem-c-feedback__option-list-item govuk-visually-hidden" hidden="">
+            <a class="gem-c-feedback__prompt-link" role="button" hidden="hidden" href="/contact/govuk">
+              Maybe
+</a>          </li>
+          <li class="gem-c-feedback__option-list-item">
+            <button class="govuk-button gem-c-feedback__prompt-link js-page-is-useful" data-ga4-event="{&quot;event_name&quot;:&quot;form_submit&quot;,&quot;type&quot;:&quot;feedback&quot;,&quot;text&quot;:&quot;Yes&quot;,&quot;section&quot;:&quot;Is this page useful?&quot;,&quot;tool_name&quot;:&quot;Is this page useful?&quot;}">
+              Yes <span class="govuk-visually-hidden">this page is useful</span>
+</button>          </li>
+          <li class="gem-c-feedback__option-list-item">
+
+            <button class="govuk-button gem-c-feedback__prompt-link js-toggle-form js-page-is-not-useful" aria-controls="page-is-not-useful" data-ga4-event="{&quot;event_name&quot;:&quot;form_submit&quot;,&quot;type&quot;:&quot;feedback&quot;,&quot;text&quot;:&quot;No&quot;,&quot;section&quot;:&quot;Is this page useful?&quot;,&quot;tool_name&quot;:&quot;Is this page useful?&quot;}">
+              No <span class="govuk-visually-hidden">this page is not useful</span>
+</button>          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gem-c-feedback__prompt-questions gem-c-feedback__prompt-success js-prompt-success" role="alert" hidden="">
+      Thank you for your feedback
+    </div>
+
+    <div class="gem-c-feedback__prompt-questions gem-c-feedback__prompt-questions--something-is-wrong js-prompt-questions">
+      <button class="govuk-button gem-c-feedback__prompt-link js-toggle-form js-something-is-wrong" aria-controls="something-is-wrong" data-ga4-event="{&quot;event_name&quot;:&quot;form_submit&quot;,&quot;type&quot;:&quot;feedback&quot;,&quot;text&quot;:&quot;Report a problem with this page&quot;,&quot;section&quot;:&quot;Is this page useful?&quot;,&quot;tool_name&quot;:&quot;Is this page useful?&quot;}">
+        Report a problem with this page
+</button>    </div>
+  </div>
+</div>
+
+  <form action="/contact/govuk/problem_reports" id="something-is-wrong" class="gem-c-feedback__form js-feedback-form" method="post" hidden="">
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <div class="gem-c-feedback__error-summary gem-c-feedback__js-show js-errors" tabindex="-1" hidden=""></div>
+
+      <input type="hidden" name="url" value="https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">
+
+      <h2 class="gem-c-feedback__form-heading">Help us improve GOV.UK</h2>
+      <p id="feedback_explanation" class="gem-c-feedback__form-paragraph">Do not include personal or financial information like your National Insurance number or credit card details.</p>
+
+      <div class="govuk-visually-hidden" aria-hidden="true">
+        <label for="giraffe">This field is for robots only. Please leave blank</label>
+        <input id="giraffe" name="giraffe" type="text" pattern=".{0}" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="gem-c-textarea govuk-form-group govuk-!-margin-bottom-6">
+    
+  <label for="textarea-6f58d056" class="gem-c-label govuk-label">What were you doing?</label>
+
+
+
+
+
+  <textarea name="what_doing" class="govuk-textarea" id="textarea-6f58d056" rows="3" spellcheck="true" aria-describedby="feedback_explanation"></textarea>
+     
+</div>
+
+      <div class="gem-c-textarea govuk-form-group govuk-!-margin-bottom-6">
+    
+  <label for="textarea-174962f2" class="gem-c-label govuk-label">What went wrong?</label>
+
+
+
+
+
+  <textarea name="what_wrong" class="govuk-textarea" id="textarea-174962f2" rows="3" spellcheck="true"></textarea>
+     
+</div>
+
+
+      <div class="gem-c-feedback__button-wrapper">
+        
+
+  <button class="gem-c-button govuk-button govuk-!-margin-bottom-6" type="submit" data-ga4-event="{&quot;event_name&quot;:&quot;form_submit&quot;,&quot;type&quot;:&quot;feedback&quot;,&quot;text&quot;:&quot;Send&quot;,&quot;section&quot;:&quot;Help us improve GOV.UK&quot;,&quot;tool_name&quot;:&quot;Help us improve GOV.UK&quot;}">Send</button>
+
+
+
+        
+
+  <button class="gem-c-button govuk-button gem-c-button--secondary-quiet govuk-!-margin-bottom-0 js-close-form" type="submit" aria-controls="something-is-wrong">Cancel</button>
+
+
+      </div>
+    </div>
+  </div>
+<input type="hidden" name="javascript_enabled" value="true"><input type="hidden" name="referrer" value="https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026"><input type="hidden" name="timer" value="0"></form>
+
+
+ <script nonce="">
+//<![CDATA[
+  document.addEventListener("DOMContentLoaded", function () {
+    var input = document.querySelector("#giraffe"),
+      form = document.querySelector("#something-is-wrong")
+
+    form.addEventListener("submit", spamCapture);
+
+    function spamCapture(e) {
+      if (input.value.length !== 0) return;
+      e.preventDefault();
+    }
+  });
+
+//]]>
+</script>
+  <div id="page-is-not-useful" class="gem-c-feedback__form gem-c-feedback__form--email gem-c-feedback__js-show js-feedback-form" hidden="">
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds" id="survey-wrapper">
+      <div class="gem-c-feedback__error-summary js-errors" tabindex="-1" hidden=""></div>
+
+      <h2 class="gem-c-feedback__form-heading">Help us improve GOV.UK</h2>
+      <p id="survey_explanation" class="gem-c-feedback__form-paragraph">
+        To help us improve GOV.UK, we’d like to know more about your visit today.
+        <a href="https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026" class="govuk-link" target="_blank" rel="noopener noreferrer external">Please fill in this survey (opens in a new tab<noscript> and requires JavaScript</noscript>)</a>.
+      </p>
+
+      
+
+  <button class="gem-c-button govuk-button gem-c-button--secondary-quiet govuk-!-margin-bottom-6 js-close-form" type="submit" aria-controls="page-is-not-useful">Cancel</button>
+
+
+    </div>
+  </div>
+</div>
+
+</div>
+      </div>
+
+        <footer data-module="ga4-link-tracker" class="gem-c-layout-footer govuk-footer" data-ga4-link-tracker-module-started="true">
+  <div class="govuk-width-container">
+    <svg xmlns="http://www.w3.org/2000/svg" focusable="false" role="presentation" viewBox="0 0 64 60" height="30" width="32" fill="currentcolor" class="govuk-footer__crown">
+      <g>
+        <circle cx="20" cy="17.6" r="3.7"></circle>
+        <circle cx="10.2" cy="23.5" r="3.7"></circle>
+        <circle cx="3.7" cy="33.2" r="3.7"></circle>
+        <circle cx="31.7" cy="30.6" r="3.7"></circle>
+        <circle cx="43.3" cy="17.6" r="3.7"></circle>
+        <circle cx="53.2" cy="23.5" r="3.7"></circle>
+        <circle cx="59.7" cy="33.2" r="3.7"></circle>
+        <circle cx="31.7" cy="30.6" r="3.7"></circle>
+        <path d="M33.1,9.8c.2-.1.3-.3.5-.5l4.6,2.4v-6.8l-4.6,1.5c-.1-.2-.3-.3-.5-.5l1.9-5.9h-6.7l1.9,5.9c-.2.1-.3.3-.5.5l-4.6-1.5v6.8l4.6-2.4c.1.2.3.3.5.5l-2.6,8c-.9,2.8,1.2,5.7,4.1,5.7h0c3,0,5.1-2.9,4.1-5.7l-2.6-8ZM37,37.9s-3.4,3.8-4.1,6.1c2.2,0,4.2-.5,6.4-2.8l-.7,8.5c-2-2.8-4.4-4.1-5.7-3.8.1,3.1.5,6.7,5.8,7.2,3.7.3,6.7-1.5,7-3.8.4-2.6-2-4.3-3.7-1.6-1.4-4.5,2.4-6.1,4.9-3.2-1.9-4.5-1.8-7.7,2.4-10.9,3,4,2.6,7.3-1.2,11.1,2.4-1.3,6.2,0,4,4.6-1.2-2.8-3.7-2.2-4.2.2-.3,1.7.7,3.7,3,4.2,1.9.3,4.7-.9,7-5.9-1.3,0-2.4.7-3.9,1.7l2.4-8c.6,2.3,1.4,3.7,2.2,4.5.6-1.6.5-2.8,0-5.3l5,1.8c-2.6,3.6-5.2,8.7-7.3,17.5-7.4-1.1-15.7-1.7-24.5-1.7h0c-8.8,0-17.1.6-24.5,1.7-2.1-8.9-4.7-13.9-7.3-17.5l5-1.8c-.5,2.5-.6,3.7,0,5.3.8-.8,1.6-2.3,2.2-4.5l2.4,8c-1.5-1-2.6-1.7-3.9-1.7,2.3,5,5.2,6.2,7,5.9,2.3-.4,3.3-2.4,3-4.2-.5-2.4-3-3.1-4.2-.2-2.2-4.6,1.6-6,4-4.6-3.7-3.7-4.2-7.1-1.2-11.1,4.2,3.2,4.3,6.4,2.4,10.9,2.5-2.8,6.3-1.3,4.9,3.2-1.8-2.7-4.1-1-3.7,1.6.3,2.3,3.3,4.1,7,3.8,5.4-.5,5.7-4.2,5.8-7.2-1.3-.2-3.7,1-5.7,3.8l-.7-8.5c2.2,2.3,4.2,2.7,6.4,2.8-.7-2.3-4.1-6.1-4.1-6.1h10.6,0Z"></path>
+      </g>
+    </svg>
+      <div class="govuk-footer__navigation">
+            <div class="govuk-grid-column-two-thirds govuk-!-display-none-print">
+              <h2 class="govuk-footer__heading govuk-heading-m">Services and information</h2>
+                <ul class="govuk-footer__list govuk-footer__list--columns-2">
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;1&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/benefits">Benefits</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;2&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/births-deaths-marriages">Births, death, marriages and care</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;3&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/business">Business and self-employed</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;4&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/childcare-parenting">Childcare and parenting</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;5&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/citizenship">Citizenship and living in the UK</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;6&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/justice">Crime, justice and the law</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;7&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/disabilities">Disabled people</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;8&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/driving">Driving and transport</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;9&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/education">Education and learning</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;10&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/employing-people">Employing people</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;11&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/environment-countryside">Environment and countryside</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;12&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/housing-local-services">Housing and local services</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;13&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/tax">Money and tax</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;14&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/abroad">Passports, travel and living abroad</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;15&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/visas-immigration">Visas and immigration</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;16&quot;,&quot;index_section&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;16&quot;,&quot;section&quot;:&quot;Services and information&quot;}" href="/browse/working">Working, jobs and pensions</a>
+                      </li>
+                </ul>
+            </div>
+            <div class="govuk-grid-column-one-third govuk-!-display-none-print">
+              <h2 class="govuk-footer__heading govuk-heading-m">Government activity</h2>
+                <ul class="govuk-footer__list govuk-footer__list--columns-1">
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;1&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/government/organisations">Departments</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;2&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/news-and-communications">News</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;3&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/guidance-and-regulation">Guidance and regulation</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;4&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/research-and-statistics">Research and statistics</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;5&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/policy-papers-and-consultations">Policy papers and consultations</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;6&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/search/transparency-and-freedom-of-information-releases">Transparency</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;7&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/government/how-government-works">How government works</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;8&quot;,&quot;index_section&quot;:&quot;2&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Government activity&quot;}" href="/government/get-involved">Get involved</a>
+                      </li>
+                </ul>
+            </div>
+      </div>
+
+      <hr class="govuk-footer__section-break govuk-!-display-none-print">
+    <div class="govuk-footer__meta">
+      <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+          <h2 class="govuk-visually-hidden">Support links</h2>
+          <ul class="govuk-footer__inline-list govuk-!-display-none-print">
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;1&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/help">Help</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;2&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/help/privacy-notice">Privacy</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;3&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/help/cookies">Cookies</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;4&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/help/accessibility-statement">Accessibility statement</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;5&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/contact">Contact</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;6&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/help/terms-conditions">Terms and conditions</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" lang="cy" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;7&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/cymraeg">Rhestr o Wasanaethau Cymraeg</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;footer&quot;,&quot;index_link&quot;:&quot;8&quot;,&quot;index_section&quot;:&quot;3&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;index_total&quot;:&quot;8&quot;,&quot;section&quot;:&quot;Support links&quot;}" href="/government/organisations/government-digital-service">Government Digital Service</a>
+              </li>
+          </ul>
+          <svg aria-hidden="true" focusable="false" class="govuk-footer__licence-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 483.2 195.7" height="17" width="41">
+            <path fill="currentColor" d="M421.5 142.8V.1l-50.7 32.3v161.1h112.4v-50.7zm-122.3-9.6A47.12 47.12 0 0 1 221 97.8c0-26 21.1-47.1 47.1-47.1 16.7 0 31.4 8.7 39.7 21.8l42.7-27.2A97.63 97.63 0 0 0 268.1 0c-36.5 0-68.3 20.1-85.1 49.7A98 98 0 0 0 97.8 0C43.9 0 0 43.9 0 97.8s43.9 97.8 97.8 97.8c36.5 0 68.3-20.1 85.1-49.7a97.76 97.76 0 0 0 149.6 25.4l19.4 22.2h3v-87.8h-80l24.3 27.5zM97.8 145c-26 0-47.1-21.1-47.1-47.1s21.1-47.1 47.1-47.1 47.2 21 47.2 47S123.8 145 97.8 145"></path>
+          </svg>
+          <span class="govuk-footer__licence-description" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;section&quot;:&quot;Licence&quot;,&quot;index_section&quot;:&quot;4&quot;,&quot;index_link&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;text&quot;:&quot;Open Government Licence v3.0&quot;,&quot;index_total&quot;:&quot;1&quot;,&quot;type&quot;:&quot;footer&quot;}">
+            All content is available under the <a class="govuk-footer__link" href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="license">Open Government Licence v3.0</a>, except where otherwise stated
+          </span>
+      </div>
+      <div class="govuk-footer__meta-item" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;section&quot;:&quot;Copyright&quot;,&quot;index_section&quot;:&quot;5&quot;,&quot;index_link&quot;:&quot;1&quot;,&quot;index_section_count&quot;:&quot;5&quot;,&quot;text&quot;:&quot;© Crown copyright&quot;,&quot;index_total&quot;:&quot;1&quot;,&quot;type&quot;:&quot;footer&quot;}">
+        <a class="govuk-footer__link govuk-footer__copyright-logo" href="https://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/crown-copyright/">© Crown copyright</a>
+      </div>
+    </div>
+  </div>
+</footer>
+    <script src="/assets/frontend/application-08a98d8b773d1756791c8badd2fc3071db29006b028f0e7a9d75dd6883961f5f.js" type="module"></script>
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration></html>

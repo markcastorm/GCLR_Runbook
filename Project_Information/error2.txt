@@ -1,0 +1,77 @@
+MarkCastro@DESKTOP-UP05FK7 MINGW64 /d/Projects/GCLR_Runbook
+$ python main.py
+2026-06-08 11:20:09,894 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 11:20:09,894 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 11:20:17,974 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:20:19,537 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:20:21,333 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 11:20:21,334 - scraper - INFO - Using ChromeDriver at: C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32\chromedriver.exe
+
+DevTools listening on ws://127.0.0.1:51968/devtools/browser/e2a78a83-cf63-4ea0-ab54-9a5c31dc773e
+2026-06-08 11:20:26,773 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-08 11:20:30,753 - scraper - INFO - Accepted cookies
+2026-06-08 11:20:33,685 - scraper - INFO - Selected report: COVID-19 loan guarantee schemes repayment data: September 2025 (4 February 2026)
+2026-06-08 11:20:37,284 - scraper - INFO - Navigating to HTML report: https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2025/covid-19-loan-guarantee-schemes-repayment-data-september-2025
+[13296:6572:0608/112037.964:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[13296:6572:0608/112038.041:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[13296:6572:0608/112038.251:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[13296:6572:0608/112038.731:ERROR:google_apis\gcm\engine\mcs_client.cc:702]   Error code: 401  Error message: Authentication Failed: wrong_secret
+[13296:6572:0608/112038.731:ERROR:google_apis\gcm\engine\mcs_client.cc:704] Failed to log in to GCM, resetting connection.
+2026-06-08 11:20:45,489 - orchestrator - INFO - Extracting data and metadata from HTML...
+2026-06-08 11:20:51,012 - orchestrator - INFO - Extracted data for 2025-Q3 (Released: 2026-02-04T11:00:00)
+2026-06-08 11:20:51,012 - orchestrator - INFO - Updating Master file...
+2026-06-08 11:20:51,212 - file_generator - WARNING - Quarter 2025-Q3 already exists in master. Appending anyway as requested.
+2026-06-08 11:20:51,212 - file_generator - INFO - Updated master file with 2025-Q3 data.
+2026-06-08 11:20:51,236 - orchestrator - INFO - Generating output files (Data, Meta, ZIP)...
+2026-06-08 11:20:51,355 - orchestrator - ERROR - Pipeline failed: Error tokenizing data. C error: Expected 6 fields in line 15, saw 11
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 44, in run_pipeline
+    file_generator.generate_outputs(metadata)
+  File "D:\Projects\GCLR_Runbook\file_generator.py", line 67, in generate_outputs
+    df_master = pd.read_csv(config.MASTER_FILE, header=None)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 306, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 1947, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 215, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 832, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 897, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 868, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 885, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2084, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 6 fields in line 15, saw 11
+
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\main.py", line 15, in <module>
+    orchestrator.run_pipeline()
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 44, in run_pipeline
+    file_generator.generate_outputs(metadata)
+  File "D:\Projects\GCLR_Runbook\file_generator.py", line 67, in generate_outputs
+    df_master = pd.read_csv(config.MASTER_FILE, header=None)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 306, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 1947, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 215, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 832, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 897, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 868, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 885, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2084, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 6 fields in line 15, saw 11

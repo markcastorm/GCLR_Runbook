@@ -1,0 +1,6 @@
+selenium
+selenium-stealth
+webdriver-manager
+beautifulsoup4
+pandas
+openpyxl

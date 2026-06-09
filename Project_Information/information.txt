@@ -1,0 +1,604 @@
+Follow the SIMBA pipeline architecture documented in:
+- D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\CLAUDE.md (full technical context)
+((D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\scraper.py)
+(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\orchestrator.py)
+(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\main.py)
+(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\file_generator.py)
+(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\extractor.py)
+(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\config.py)) so this are the files that make upt the claud.md  read them only if you dont udertand the claude.md file to save tokens
+
+
+- D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\Project_information\PIPELINE_PROMPT.md (file skeletons + rules)
+
+Same structure: config.py, scraper.py, extractor.py, file_generator.py, orchestrator.py, main.py
+Same output: DATA .xls, META .xls, ZIP, master CSV update, timestamped + latest folders
+Same environment: Windows dev, Docker Linux production, all packages pre-installed, os.path.join() everywhere
+
+now weare getting started on a new runnbook(D:\Projects\GCLR_Runbook\Project_Information\GCLR_Runbook.docx) its docx  file you can use a script to read docx files since you cant read doxc file here is the pdf version (D:\Projects\GCLR_Runbook\Project_Information\GCLR_Runbook.docx.pdf) files
+Here is the csv version (D:\Projects\GCLR_Runbook\Project_Information\GCLR_DATA_20260605.xlsx - Sheet1.csv) of the manual data
+HEre is the xlsx version (D:\Projects\GCLR_Runbook\Project_Information\GCLR_DATA_20260605.xlsx)
+Meta  file (D:\Projects\GCLR_Runbook\Project_Information\GCLR_META_20250722.xlsx)
+
+analyze them first before we started 
+thistime we will  have the config.py  add the necessary collumns mapinng since the sub headers and headers in the manual data will be exactly the way they are to every output and in the exact arrangemen  since they are absolute unless other wise
+remember they are absolute so store them in the config .py
+(D:\Projects\GCLR_Runbook\Project_Information\GCLR_DATA_20260605.xlsx - Sheet1.csv)  analyze these files verry keenly they are verry important  lets get started
+
+lets first start with the scraper.py 
+we need to  visit this link using selenium stealth ensure we mimic human clicks   and winreg too ensure it works for linux too other wise if it cant dont use it also ensure also works for headles true too
+lets visit this link
+(https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data)
+ so when we visit this site it looks like this (D:\Projects\GCLR_Runbook\Project_Information\i.png) here is the sample html  (D:\Projects\GCLR_Runbook\Project_Information\sample.txt) its a hudge file so dont try reading the full fille concentrate on f the sections you need only
+
+first we need to accept all cookies(<button class="gem-c-button govuk-button" type="submit" data-accept-cookies="true" data-cookie-types="all">Accept additional cookies</button>) simulate human clicks please please lets avoid detection at all cost meeani wewill be going stealth  mode 
+
+we scroll down to this section (<div class="govuk-!-margin-bottom-8">
+              <ul data-module="ga4-link-tracker" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;document list&quot;}" class="gem-c-document-list govuk-!-margin-bottom-5" data-ga4-link-tracker-module-started="true">
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026">COVID-19 loan guarantee schemes repayment data: March 2026</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2026-06-05T13:34:57+01:00">
+                       5 June 2026
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025">COVID-19 loan guarantee schemes repayment data: December 2025</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2026-05-12T12:13:24+01:00">
+                      12 May 2026
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2025">COVID-19 loan guarantee schemes repayment data: September 2025</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2026-02-04T14:25:01+00:00">
+                       4 February 2026
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-june-2025">COVID-19 loan guarantee schemes repayment data: June 2025</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2025-11-12T12:38:38+00:00">
+                      12 November 2025
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2025">COVID-19 loan guarantee schemes repayment data: March 2025</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2025-08-14T15:28:14+01:00">
+                      14 August 2025
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2024">COVID-19 loan guarantee schemes repayment data: December 2024</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2025-05-20T08:01:01+01:00">
+                      20 May 2025
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2024">COVID-19 loan guarantee schemes repayment data: September 2024</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2025-02-10T14:04:14+00:00">
+                      10 February 2025
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-june-2024">COVID-19 loan guarantee schemes repayment data: June 2024</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2024-11-12T10:08:25+00:00">
+                      12 November 2024
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2024">COVID-19 loan guarantee schemes repayment data: March 2024</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2024-08-30T12:57:26+01:00">
+                      30 August 2024
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2023">COVID-19 loan guarantee schemes repayment data: December 2023</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2024-05-24T10:55:36+01:00">
+                      24 May 2024
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+      <li class="gem-c-document-list__item  ">
+
+        <div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data">COVID-19 loan guarantee schemes repayment data: March 2022 to September 2023</a>
+</div>
+
+
+          <ul class="gem-c-document-list__item-metadata">
+
+                <li class="gem-c-document-list__attribute">
+                    <time datetime="2023-11-28T09:00:00+00:00">
+                      28 November 2023
+                    </time>
+</li>
+                <li class="gem-c-document-list__attribute">
+                    Transparency data
+</li>          </ul>
+
+
+      </li>
+</ul>
+          </div>)
+
+
+          verry dynamicly  the collection section we look for the section dynamicaly without hardcoding  then we analyze the (COVID-19 loan guarantee schemes repayment data)
+          as you see they are organized by dates so the config needs to have a setiing for date  where i can set what i want and when i set to None it should always look for the lates report based on the (<li class="gem-c-document-list__attribute">
+                    <time datetime="2026-06-05T13:34:57+01:00">
+                       5 June 2026
+                    </time>
+</li>) date available for every report we need to save this date to a json file  this check will help us determine if new data has comeout or not i also need a setting to bypass this check if i need too
+
+
+so currently the latest date in the list is (5 June 2026) meanin we will click this (<div class="gem-c-document-list__item-title">          <a class="  govuk-link gem-print-force-link-styles " href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026">COVID-19 loan guarantee schemes repayment data: March 2026</a>
+</div>) it will lead us to a new page like this (D:\Projects\GCLR_Runbook\Project_Information\u.png)here is the sample htmp (D:\Projects\GCLR_Runbook\Project_Information\sample2.txt) hudge file concentrate on the section you need only 
+we scrol down to the documents section (<section id="documents">
+    
+<div class="gem-c-heading govuk-!-margin-bottom-4">
+
+  <h2 class="gem-c-heading__text govuk-heading-m">
+    Documents
+</h2></div>
+      <section data-module="ga4-link-tracker" class="gem-c-attachment govuk-!-margin-bottom-6" data-ga4-link-tracker-module-started="true">
+  <div class="gem-c-attachment__thumbnail govuk-!-display-none-print">
+    <a class="govuk-link" target="_self" tabindex="-1" aria-hidden="true" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;attachment&quot;}" href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">
+        <svg class="gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--html" version="1.1" viewBox="0 0 99 140" width="99" height="140" aria-hidden="true">
+  <path d="M30,95h57v9H30V95z M30,77v9h39v-9H30z M30,122h48v-9H30V122z M12,68h9v-9h-9V68z M12,104h9v-9h-9V104z M12,86h9v-9h-9V86z M12,122h9v-9h-9V122z M87,12v27H12V12H87z M33,17h-4v8h-6v-8h-4v18h4v-7l6,0v7l4,0V17z M49,17H35l0,3h5v15h4V20l5,0V17z M68,17h-4 l-5,6l-5-6h-4v18h4l0-12l5,6l5-6l0,12h4V17z M81,32h-6V17h-4v18h10V32z M30,68h57v-9H30V68z" stroke-width="0"></path>
+</svg>
+
+</a></div>
+  <div class="gem-c-attachment__details">
+    <h3 class="gem-c-attachment__title">
+      <a class="govuk-link" target="_self" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;attachment&quot;}" href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">COVID-19 loan guarantee schemes repayment data: March 2026</a>
+</h3>
+
+
+      <p class="gem-c-attachment__metadata"><span class="gem-c-attachment__attribute">HTML</span></p>
+
+
+
+
+</div></section>
+      <section data-module="ga4-link-tracker" class="gem-c-attachment govuk-!-margin-bottom-6" data-ga4-link-tracker-module-started="true">
+  <div class="gem-c-attachment__thumbnail govuk-!-display-none-print">
+    <a class="govuk-link" target="_self" tabindex="-1" aria-hidden="true" data-ga4-link="{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}" href="https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods">
+        <svg class="gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet" version="1.1" viewBox="0 0 99 140" width="99" height="140" aria-hidden="true">
+  <path d="M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z" stroke-width="0"></path>
+  <path d="M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z" stroke-width="0"></path>
+  <path d="M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5" fill="none" stroke-miterlimit="10" stroke-width="2"></path>
+</svg>
+
+</a></div>
+  <div class="gem-c-attachment__details">
+    <h3 class="gem-c-attachment__title">
+      <a class="govuk-link" target="_self" data-ga4-link="{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}" href="https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods">COVID-19 loan guarantee schemes repayment data: March 2026</a>
+</h3>
+
+
+      <p class="gem-c-attachment__metadata"><span class="gem-c-attachment__attribute"><abbr title="OpenDocument Spreadsheet" class="gem-c-attachment__abbr">ODS</abbr></span>, <span class="gem-c-attachment__attribute">61.5 KB</span></p>
+
+
+
+        <p class="gem-c-attachment__metadata">
+          This file is in an <a href="https://www.gov.uk/guidance/using-open-document-formats-odf-in-your-organisation" target="_self" class="govuk-link">OpenDocument</a> format
+</p>
+</div></section>
+  </section>) 
+  we click (COVID-19 loan guarantee schemes repayment data: March 2026
+HTML) the htm versition this has to be highly dynamic not hard coded since the dates change per different quaters we will click this which will lead us to a new page (<h3 class="gem-c-attachment__title">
+      <a class="govuk-link" target="_self" data-ga4-link="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;attachment&quot;}" href="/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026">COVID-19 loan guarantee schemes repayment data: March 2026</a>
+</h3>)which will lead us to a page like this (D:\Projects\GCLR_Runbook\Project_Information\y.png) here is the sample html(D:\Projects\GCLR_Runbook\Project_Information\sample3.txt)
+we need to scroll dwn to the (Headline figures) SECTOION dynamiclay without hardcoding elements  (<div class="govspeak"><p>This publication is the quarterly performance update on the COVID-19 loan guarantee schemes, inclusive of:</p>
+
+<ul>
+  <li>the Bounce Back Loans Scheme (<abbr title="Bounce Back Loan Scheme">BBLS</abbr>)</li>
+  <li>the Coronavirus Business Interruption Loan Scheme (<abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>)</li>
+  <li>the Coronavirus Large Business Interruption Loan Scheme (<abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>)</li>
+</ul>
+
+<p>Data points are aligned across schemes, with lender-level data on all portfolios. Scheme-level data is also available in the aggregated totals included in the tables.</p>
+
+<p>As part of the government’s ongoing commitment to provide transparency on scheme performance, supplemental data is included on guarantee removals and additional activities that reduce the taxpayer obligations under scheme guarantees.</p>
+
+<p><a rel="external" href="https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods">Data tables</a> (1 to 12, ODS file, 62 KB) are available in downloadable format along with notes. When reviewing the data, please refer to the definitions and limitations included in the publication to enable a meaningful evaluation.</p>
+
+<h2 id="headline-figures">1. Headline figures</h2>
+
+<p>These are aggregated figures across all schemes.</p>
+
+<ul>
+  <li>£76.84 billion: the total drawn value</li>
+  <li>£5.54 billion: the outstanding balance of total drawn loans making payments on schedule</li>
+  <li>£30.65 billion: the amount that has been fully repaid by borrowers</li>
+  <li>£0.72 billion: the outstanding balance of loans in arrears that have not yet progressed to defaulted</li>
+  <li>£0.18 billion: the outstanding balance of loans defaulted that have not yet progressed to claimed</li>
+  <li>£0.20 billion: the outstanding balance of loans claimed that have not yet progressed to settled</li>
+  <li>£12.98 billion: the total settled amount (the amount paid out to lenders under all schemes’ Guarantee Agreements)</li>
+  <li>£26.58 billion: outstanding balance reduction (see appropriate paragraph for detailed explanation)</li>
+  <li>£1.94 billion: the total drawn value flagged by lenders as suspected fraud* (<abbr title="Bounce Back Loan Scheme">BBLS</abbr> and <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>)</li>
+  <li>
+<abbr title="Bounce Back Loan Scheme">BBLS</abbr> accounts for the majority of the COVID-19 loan schemes, by both volume and total value of loans</li>
+</ul>
+
+<p>(See Table 1, Table 6 and Table 10 for lender-level details of outstanding balances and final amounts for <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>, respectively).</p>
+
+<p>*There are no <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans subject to the guarantee that have been flagged as suspected fraud by lenders.</p>
+
+<h2 id="reduction-in-guarantee-obligations">2. Reduction in guarantee obligations</h2>
+<p>As the scheme portfolios are maturing, there is a degree of reduction in the schemes’ guarantee obligations. The contributory factors are reported in 2 data set categorisations as follows.</p>
+
+<h3 id="outstanding-balance-reduction">2.1 Outstanding balance reduction</h3>
+<p>To date, the outstanding balance of total drawn loans has reduced by £26.58 billion with a corresponding reduction in obligations under the schemes’ guarantees. Reasons for this reduction include:</p>
+
+<ul>
+  <li>standard repayments as per the loan’s repayment plan</li>
+  <li>recoveries made prior to a claim</li>
+  <li>one-off lump sum overpayments</li>
+  <li>claimed and settled <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> facilities only, the 20% of the outstanding balance that was not guaranteed and therefore not paid by government</li>
+  <li>other ad-hoc payments that have reduced the outstanding balance of the loans</li>
+</ul>
+
+<p>There is no obligation for lenders to report standard repayments until a facility is in arrears or defaults. Consequently, reductions in outstanding balances are calculated based on term, drawn value, arrears and whether any forbearance measures have been agreed such as Pay As You Grow. Loans amortise at different rates and the standard repayment plans will vary.</p>
+
+<h3 id="guarantee-removals">2.2 Guarantee removals</h3>
+<p>Guarantee removals most frequently occur when lenders, either through their own processes or in discussion with British Business Bank, identify issues within their portfolio of scheme facilities. Issues can include matters such as data entry errors or where the lender wishes to voluntarily remove the facility from guarantee cover for other reasons. Where specific facilities are identified, each facility is reviewed and, where that facility has been settled, the payment claim that has been paid by the guarantor (together with the relevant Business Interruption Payment (<abbr title="Business Interruption Payment">BIP</abbr>) or Scheme Lender Fee, or both, where appropriate) is refunded by the lender accordingly.</p>
+
+<p>As at 31 March 2026, the government guarantee has been removed from 14,757 loans to a total value of £1.16 billion with the following breakdown for each scheme:</p>
+
+<ul>
+  <li>
+<abbr title="Bounce Back Loan Scheme">BBLS</abbr> – the government guarantee has been removed from 14,121 loans to a total value of £499.68 million</li>
+  <li>
+<abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> – the government guarantee has been removed from 622 loans to a total value of £155.7 million</li>
+  <li>
+<abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> – the government guarantee has been removed from 14 loans to a total value of £504.72 million</li>
+</ul>
+
+<p>As at 31 March 2026, the government guarantee has been removed for the following reasons:</p>
+
+<ul>
+  <li>lender discussion – the government guarantee has been removed from 7,639 loans to a total value of £737.62 million</li>
+  <li>data entry error – the government guarantee has been removed from 7,118 loans to a total value of £422.48 million</li>
+</ul>
+
+<p>Guarantee removal values and volumes can and do fluctuate; guarantees can be retrospectively removed or added at any given time. All amendments are processed in accordance with British Business Bank and scheme governance requirements.</p>
+
+<p>It is important to note that the number and value of loans removed from guarantee represents the gross figure, before any data corrections have been made and re-entered on the scheme portal. As such, this does not equate to the value of the reduction in taxpayer liability. The nature in which the removals data is entered onto the scheme portal is such that it is not possible to identify the net figure.</p>
+
+<h2 id="bounce-back-loan-scheme-bbls-performance-data">3. Bounce Back Loan Scheme (<abbr title="Bounce Back Loan Scheme">BBLS</abbr>) performance data</h2>
+<p>Businesses have drawn a total of £46.47 billion (see Table 3). 66.33% of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> facilities by volume are either fully repaid (19.38% – up from 17.89% in the last quarterly publication) or on schedule (46.95% – down from 48.99% in the last quarterly publication). 3.87% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.70% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 28.29% of the total <abbr title="Bounce Back Loan Scheme">BBLS</abbr> facilities by volume (see Table 2 and Figure 1).</p>
+
+<p>Lenders have flagged £1.88 billion of the £46.47 billion of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> drawn value as suspected fraud (see Table 3). The data shows that, of the £11.82 billion total settled amount as at 31 March 2026, £1.58 billion has been paid out to lenders against loans with a suspected fraud flag (see Table 4). Since fraudulent loans are likely to be among the first to default, it is assumed that the proportion of guarantee claims linked to loans with a suspected fraud flag should decline as the scheme matures, although this will only become apparent over time.</p>
+
+<h4 id="figure-1-furthest-life-event-reached-by-volume-percentage-of-facilities--bbls">Figure 1: Furthest life event reached by volume (percentage of facilities) – <abbr title="Bounce Back Loan Scheme">BBLS</abbr>
+</h4>
+
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/69fb467acd2e0e8b5b20b1d4/Chart_1.svg" alt=""></div></figure>
+
+<h4 id="notes-on-figure-1">Notes on Figure 1</h4>
+<p>Fully repaid is the final life event, but is displayed first in this figure for readability.</p>
+
+<p>Figure 1 shows the volume of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan-level data from lenders, which reports the status of each loan – rather than the value of the loans (where, there may be small discrepancies in the total depending on the precise payment status of the loans).</p>
+
+<h3 id="pay-as-you-grow-payg">3.1 Pay As You Grow (PAYG)</h3>
+<p>37.17% of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> businesses have used one or more of the Pay As You Grow options offered under the scheme (up from 37.04%  since the last quarterly publication). These options give greater flexibility to businesses that wish to manage their loan repayments more effectively by offering a variety of options to structure their repayments (see Table 5).</p>
+
+<h2 id="coronavirus-business-interruption-loan-scheme-cbils-performance-data">4. Coronavirus Business Interruption Loan Scheme (<abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>) performance data:</h2>
+<p>Businesses have drawn a total of £25.83 billion (see Table 8). 87.38% of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> facilities by volume are either fully repaid (64.55% – up from 60.40% in the last quarterly publication) or on schedule (22.82% – down from 27.23% in the last quarterly publication). 0.97% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.42% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 10.94% of the total <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> facilities by volume (see Table 7 and Figure 2).</p>
+
+<p>Lenders have flagged £0.06 billion of the £25.83 billion of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> drawn value as suspected fraud (see Table 8). The data shows that, of the £1.11 billion total settled amount as at 31 March 2026, £0.03 billion has been paid out to lenders against loans with a suspected fraud flag (see Table 9).</p>
+
+<h4 id="figure-2-furthest-life-event-reached-by-volume-percentage-of-facilities--cbils">Figure 2: Furthest life event reached by volume (percentage of facilities) – <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>
+</h4>
+
+<h5 id="lenders-with-more-than-4000-facilities">Lenders with more than 4,000 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b784f56856fd11c0b0b6/Chart_2.svg" alt=""></div></figure>
+
+<h5 id="lenders-with-201-to-4000-facilities">Lenders with 201 to 4,000 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b792f56856fd11c0b0b7/Chart_3.svg" alt=""></div></figure>
+
+<h5 id="lenders-with-76-to-200-facilities">Lenders with 76 to 200 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b79c8e85b4e5346abfd8/Chart_4.svg" alt=""></div></figure>
+
+<h5 id="lenders-with-26-to-75-facilities">Lenders with 26 to 75 facilities</h5>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b7a756960b0542c0b0b2/Chart_5.svg" alt=""></div></figure>
+
+<h4 id="lenders-with-fewer-than-26-facilities">Lenders with fewer than 26 facilities</h4>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/6a22b7b08e85b4e5346abfd9/Chart_6.svg" alt=""></div></figure>
+
+<h4 id="notes-on-figure-2">Notes on Figure 2</h4>
+<p>Fully repaid is the final life event, but is displayed first in this figure for readability.</p>
+
+<p>Figure 2 shows the volume of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan-level data from lenders, which reports the status of each loan – rather than the value of the loans (where, there may be small discrepancies in the total depending on the precise payment status of the loans).</p>
+
+<h2 id="coronavirus-large-business-interruption-loan-scheme-clbils-performance-data">5. Coronavirus Large Business Interruption Loan Scheme (<abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>) performance data</h2>
+<p>Businesses have drawn a total of £4.54 billion (see Table 12). 97.36% of <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> facilities by volume are either fully repaid (96.39% – up from 96.11% in the last quarterly publication) or on schedule (0.97% – down from 1.25% in the last quarterly publication). 0.28% of all scheme facilities by volume are currently in arrears (but not yet progressed to defaulted) and 0.14% by volume are currently defaulted (but have not yet progressed to claimed by lenders). The government guarantee has so far been settled on 2.22% of the total <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> facilities by volume (see Table 11 and Figure 3).</p>
+
+<p>There are no <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans subject to the guarantee that have been flagged as suspected fraud by lenders.</p>
+
+<h4 id="figure-3-furthest-life-event-reached-by-volume-percentage-of-facilities--clbils">Figure 3: Furthest life event reached by volume (percentage of facilities) – <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>
+</h4>
+<figure class="image embedded"><div class="img"><img src="https://assets.publishing.service.gov.uk/media/69fb46c0cd2e0e8b5b20b1d6/Chart_7.svg" alt=""></div></figure>
+
+<h4 id="notes-on-figure-3">Notes on Figure 3</h4>
+<p>Fully repaid is the final life event, but is displayed first in this figure for readability.</p>
+
+<p>Figure 3 shows the volume of <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans, per lender, with the furthest life event reached. This data adds up to 100% because it is based on the volume of loans drawing on individual loan level data from lenders which reports the status of each loan – rather than the value of the loans (where,  there may be small discrepancies in the total depending on the precise payment status of the loans).</p>
+
+<h2 id="notes-on-suspected-fraud-reporting">6. Notes on suspected fraud reporting</h2>
+<p>The figures presented in this publication are indicative levels of suspected fraud identified as at 31 March 2026. These data points are reliant on lenders’ fraud tolerance thresholds. A loan facility is marked as suspected fraud where a lender has determined that there are sufficient grounds to suspect that fraud may have occurred, and further investigation is warranted.</p>
+
+<p>Lenders are continually adapting their processes for identifying and combatting fraud to counter new methods employed by bad actors. As such, figures for suspected fraud will vary from quarter to quarter, both for individual lenders and the overall schemes.</p>
+
+<p>It is important to note that ‘suspected fraud’ will not necessarily equate to actual fraud in the scheme and the marking of a loan as ‘suspected fraud’ within the scheme portal does not necessarily mean that there has been any proven wrongdoing on the part of the borrower. Lenders are not law enforcement agencies or investigatory organisations. Ultimately it is for law enforcement and the courts to determine if fraud has been committed.</p>
+
+<h2 id="data-tables">7. Data tables</h2>
+<p>The <a rel="external" href="https://assets.publishing.service.gov.uk/media/6a22b70cf56856fd11c0b0b3/COVID_Loans_Data_March_2026.ods">data tables for COVID-19 loan guarantee schemes</a> are published alongside the release.</p>
+
+<h2 id="definitions">8. Definitions</h2>
+
+<h3 id="loan-values">8.1 Loan values</h3>
+
+<p>The value for:</p>
+
+<ul>
+  <li>‘claimed’ is the amount claimed under the guarantee</li>
+  <li>‘settled’ is the amount paid out under the guarantee</li>
+  <li>‘fully repaid’ is the full loan amount</li>
+  <li>all other life events is the outstanding balance</li>
+</ul>
+
+<h3 id="other-definitions">8.2 Other definitions</h3>
+
+<h4 id="arrears">Arrears</h4>
+<p>Loans with missed repayments are deemed to be in arrears. Loans are tracked in 30, 60 and 90-day cohorts by lenders to manage risk. Lenders report monthly arrears updates through the scheme portal on a ‘best endeavours’ basis. Some lenders submit arrears via the automated (API) functionality in the scheme portal, but it is not always possible for smaller lenders to integrate with this functionality so arrears are sometimes entered manually. Loans in arrears that have moved to a later life cycle stage (such as defaulted) will be reported in the later life cycle stage but may still carry arrears. At the time of this event occurring, this is an actual balance, and not estimated.</p>
+
+<h4 id="claimed">Claimed</h4>
+<p>The lender has submitted a claim under the guarantee. Loans sit in the claimed status while British Business Bank awaits/processes the invoice for the claim and runs relevant checks. Under the terms of the guarantee, lenders may submit claims quarterly and then the claim must be paid within 30 days of receipt of the claims invoice.</p>
+
+<h4 id="claimed-value-reason-fraud">Claimed value (reason fraud)</h4>
+<p>This indicates suspected fraud at the time of submitting a claim. Not all these facilities will materialise as actual fraud. Lenders give a reason for a claim being made when they submit a claim on the guarantee. Currently, there are only 2 reasons a lender can provide for submitting a claim – either credit loss or fraud. This is separate to the process of marking a loan as suspected fraud and lenders cannot change the reason for a claim being made once the claim is settled. This value is the amount claimed under the respective guarantee agreement for all loans that have had a claim made where the claim reason is fraud.</p>
+
+<h4 id="defaulted">Defaulted</h4>
+<p>Loans where the lender has issued a formal demand to the borrower. At the time of this occurring, this is an actual balance, and not estimated.</p>
+
+<h4 id="drawn-value">Drawn value</h4>
+<p>The total loan amount for loans which have been drawn down by the borrower.</p>
+
+<h4 id="facility-or-facilities">Facility or facilities</h4>
+<p>Refers to a COVID-19 Loan Scheme facility or facilities, being either a term loan facility, a revolving credit facility, an invoice finance facility, or an asset finance facility (as applicable) made available by an accredited lender to a borrower.</p>
+
+<h4 id="fully-repaid">Fully repaid</h4>
+<p>The facility is considered closed as there is no outstanding balance guaranteed, this may be due to the scheme facility being fully repaid or due to the lender disclaiming the guarantee.</p>
+
+<h4 id="guarantee-removals--lender-discussion">Guarantee removals – lender discussion</h4>
+<p>Guarantee removals in this category can be attributed to ongoing discussion between British Business Bank and lenders. The rationale for guarantee removal includes:</p>
+
+<ul>
+  <li>failure to comply with the terms of the Guarantee Agreement</li>
+  <li>voluntary removal by a lender (for example, following negotiations with British Business Bank or due to a lender’s internal processes)</li>
+</ul>
+
+<p>While the lender is still required to abide by the agreement with the borrower and adhere to all regulatory requirements, the guarantee removal results in no further liability to the taxpayer for the original guaranteed portion of the facility.</p>
+
+<h4 id="guarantee-removals--data-entry-error">Guarantee removals – data entry error</h4>
+<p>Lenders continuously upload data into the British Business Bank scheme portal. On occasion data errors occur. Guarantee removals in this category occur when:</p>
+
+<ul>
+  <li>a lender has mistakenly uploaded the same facility more than once into the British Business Bank scheme portal</li>
+  <li>a lender has mistakenly entered incorrect facility details that cannot be easily rectified in the scheme portal due to strict data checks and controls</li>
+</ul>
+
+<p>Once identified, the duplicated or incorrect data is removed from the scheme portal. If necessary, corrected data is then re-entered onto the scheme portal. Only the value of the original or the correct facility remains guaranteed.</p>
+
+<h4 id="loan">Loan</h4>
+<p>Includes term loan facilities only for <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, but for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> this also includes, for certain lenders, revolving credit, asset finance and invoice finance facilities.</p>
+
+<h4 id="on-schedule">On schedule</h4>
+<p>The loan is being repaid as expected, including loans for which repayment is not yet due. The government paid a Business Interruption Payment (<abbr title="Business Interruption Payment">BIP</abbr>) to cover the first 12 months of interest due on a <abbr title="Bounce Back Loan Scheme">BBLS</abbr> loan. For <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, monthly principal repayments were not due to commence until the end of the 12-month period.</p>
+
+<p>The government also paid a <abbr title="Business Interruption Payment">BIP</abbr> for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> which covered the first 12 months of interest and upfront fees on the facility. There were no features similar to <abbr title="Bounce Back Loan Scheme">BBLS</abbr> in <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> in relation to 12-month payment holidays for monthly principal payments.</p>
+
+<h4 id="outstanding-balance">Outstanding balance</h4>
+<p>When used to describe facilities on schedule, for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> this is the remaining principal balance of the facilities. This figure is provided by lenders on a monthly basis until a facility defaults or is fully repaid. For <abbr title="Bounce Back Loan Scheme">BBLS</abbr> this is a projected figure based on the amortisation profile of individual facilities. It uses existing data points to identify the remaining facility value but is limited due to some data not being available.</p>
+
+<h4 id="of-drawn-value">% of drawn value</h4>
+<p>A lender’s total drawn value as a percentage of total drawn value in the scheme.</p>
+
+<h4 id="scheme-portal">Scheme portal</h4>
+<p>The database hosted by British Business Bank as part of its role in administering the schemes. It is used by all accredited scheme lenders to report on guaranteed loans and make claims under the Guarantee Agreement. The reporting requirements have evolved over time. The portal is updated at various points in a loan life cycle as reported by lenders.</p>
+
+<p>The scheme portal is the system of record for all facilities delivered through the COVID-19 debt guarantee schemes (which includes <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>). Under the terms of the Guarantee Agreements, accredited lenders must submit facility-level data into the portal on a periodic basis to allow British Business Bank to track the exposure of His Majesty’s Government (HMG) to the portfolio.</p>
+
+<h4 id="settled">Settled</h4>
+<p>Settlement has been made following a lender making a claim. Once the guarantee claim is processed and payment is released, the loan is marked as settled on the scheme portal.</p>
+
+<p>80% of the drawn value for <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> is guaranteed, compared to 100% of the drawn value of <abbr title="Bounce Back Loan Scheme">BBLS</abbr> (in each case minus any payments and recoveries made in respect of the loan). The guarantee covers interest for <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> and for the revolving credit and invoice finance variants of <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>. All businesses remain responsible for repaying their loans under the schemes and are fully liable for the debt before, as well as after, a claim is made on the guarantee.</p>
+
+<h4 id="suspected-fraud">Suspected fraud</h4>
+<p>Drawn facilities which are currently flagged as suspected fraud by lenders. This flag can be added or removed by lenders at any point, and only the latest position can be provided. Suspected fraud value is a subset of the drawn value.</p>
+
+<h4 id="suspected-fraud-value">Suspected fraud value</h4>
+<p>Value of drawn loans which are currently flagged as suspected fraud by lenders.</p>
+
+<h2 id="limitations-and-further-considerations">9. Limitations and further considerations</h2>
+<p>The following should be considered in relation to the data:</p>
+
+<ul>
+  <li>data is as at 31 March 2026, unless otherwise stated, and extracted on 17 April 2026, from the information continuously submitted to the scheme portal by accredited scheme lenders; the accuracy of the data in the scheme portal is dependent on lenders submitting accurate and timely data and the data is not real-time</li>
+  <li>the terms of and the timing of the <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr>, and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> was exceptional and may not be representative of the lenders’ risk appetites, their general loan credit quality, or their default experience on their business-as-usual lending</li>
+  <li>given the size of the <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr>, the large numbers of loans, and the speed at which they were offered and drawn down, data being collected remains fluid and subject to refining and correction over time</li>
+  <li>the timing and level of claims made under the guarantee will vary according to a lender’s business model and the characteristics of their customers (for example, repayment options offered, age of businesses, whether <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> or <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> loans were offered to new customers or only the lender’s existing customers)</li>
+  <li>the scale of the schemes means some lenders were more advanced than others in operationalising their claims and recoveries processes, which could have led to figures being distorted initially but this will stabilise over time; lenders may submit guarantee claims quarterly in line with the terms of the guarantee</li>
+  <li>lenders report arrears at different stages in a loan life cycle; what one lender may report as arrears another lender may not (for example some lenders will only report arrears at 90 days past due while others report arrears at 31 days past due); as such, comparisons should not be drawn from arrears data</li>
+  <li>the Guarantee Agreements do not prescribe when a lender should serve demand on a borrower; this means that some lenders’ defaults will appear higher than others, but this may be because of their approach to the timing (among other things) as opposed to an indication of borrower behaviour or any overall management issues of their book</li>
+  <li>claims on the guarantee may subsequently benefit from recovery receipts achieved at a later date (which are not reflected in the figures in this release), in which case the net cost to government would reduce; all borrowers remain liable to repay the debt after a claim has been made under the <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> Guarantee Agreements</li>
+  <li>for the <abbr title="Bounce Back Loan Scheme">BBLS</abbr> portfolio lenders may have responsibly fulfilled scheme requirements but still experience a high comparative level of borrower defaults given the relaxation of credit or affordability checks</li>
+  <li>the number of loans claimed, and value, is not necessarily related to the amount of fraud in a lender’s portfolio</li>
+  <li>all data excludes loans where a scheme guarantee has been removed and the facility is no longer covered by a scheme</li>
+</ul>
+
+<p>British Business Bank periodically carries out assurance reviews on the lenders for compliance with the scheme Guarantee Agreements. The assurance programme includes assurance reviews of lenders’ submissions to the scheme portal. However, British Business Bank does not verify the data in the scheme portal against the data in the lender’s systems (the ‘source data’) on a real time basis. The accuracy of the reported data in this publication is therefore dependent on accredited scheme lenders reporting the source data they hold on their systems into the scheme portal in a timely and accurate manner. British Business Bank and the Department for Business and Trade can therefore make no warranties as to whether the source data has been reported accurately.</p>
+
+<p>Any party choosing to rely on the data detailed in this release (or any part of it) does so at its own risk. To the fullest extent permitted by law, neither British Business Bank nor the Department for Business and Trade assumes any responsibility or liability to any other party in respect of this data.</p>
+
+<p>The data presented here will be refreshed quarterly and the next release in late summer 2026 will include data as at 30 June 2026.</p>
+
+<h3 id="further-information">9.1 Further information</h3>
+<p>Further information on <abbr title="Bounce Back Loan Scheme">BBLS</abbr>, <abbr title="Coronavirus Business Interruption Loan Scheme">CBILS</abbr> and <abbr title="Coronavirus Large Business Interruption Loan Scheme">CLBILS</abbr> is available on the <a rel="external" href="https://www.british-business-bank.co.uk/">British Business Bank website</a>.</p>
+
+</div>)  here we are supposed to analyze this (1. Headline figures
+These are aggregated figures across all schemes.
+
+£76.84 billion: the total drawn value
+£5.54 billion: the outstanding balance of total drawn loans making payments on schedule
+£30.65 billion: the amount that has been fully repaid by borrowers
+£0.72 billion: the outstanding balance of loans in arrears that have not yet progressed to defaulted
+£0.18 billion: the outstanding balance of loans defaulted that have not yet progressed to claimed
+£0.20 billion: the outstanding balance of loans claimed that have not yet progressed to settled
+£12.98 billion: the total settled amount (the amount paid out to lenders under all schemes’ Guarantee Agreements)
+£26.58 billion: outstanding balance reduction (see appropriate paragraph for detailed explanation)
+£1.94 billion: the total drawn value flagged by lenders as suspected fraud* (BBLS and CBILS)
+BBLS accounts for the majority of the COVID-19 loan schemes, by both volume and total value of loans
+(See Table 1, Table 6 and Table 10 for lender-level details of outstanding balances and final amounts for BBLS, CBILS and CLBILS, respectively).
+
+*There are no CLBILS loans subject to the guarantee that have been flagged as suspected fraud by lenders.)
+based on the runbook we are interested in this *(On the page, find “Headline figures” section and save the values for the following categories: 
+the total drawn value
+the outstanding balance of total drawn loans making payments on schedule
+the outstanding balance of loans in arrears that have not yet progressed to defaulted
+the outstanding balance of loans defaulted that have not yet progressed to claimed
+the outstanding balance of loans claimed that have not yet progressed to settled
+) the values in those statements then map them directly to the  Master file (D:\Projects\GCLR_Runbook\Master_Data\Master_GCLR_DATA.csv) we will pe apending the new values to the master without interfeering with already existing data adding new row thats it
+ after the master is updated we duplicatit save it as the new output file in xlsx formart in the output folder with timestamped subfolders for every rung and a latest subfolder which will always hold only the latest files on every run   i think yoy can learn alot from the other script  
+
+
+
+
+
+

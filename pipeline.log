@@ -1,0 +1,184 @@
+2026-06-08 10:35:24,148 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 10:35:24,149 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 10:35:33,173 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 10:35:35,833 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 10:35:38,214 - WDM - INFO - There is no [win64] chromedriver "148.0.7778.178" for browser google-chrome "148.0.7778" in cache
+2026-06-08 10:35:38,228 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 10:35:44,330 - WDM - INFO - WebDriver version 148.0.7778.178 selected
+2026-06-08 10:35:44,390 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-06-08 10:35:44,402 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-06-08 10:35:47,269 - WDM - INFO - Driver downloading response is 200
+2026-06-08 10:35:48,754 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 10:35:51,913 - WDM - INFO - Driver has been saved in cache [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178]
+2026-06-08 10:35:52,042 - orchestrator - ERROR - Pipeline failed: [WinError 193] %1 is not a valid Win32 application
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 14, in run_pipeline
+    scrape_res = scraper.scrape()
+                 ^^^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 70, in scrape
+    driver = setup_driver()
+             ^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 37, in setup_driver
+    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=chrome_options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 55, in __init__
+    self.service.start()
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\common\service.py", line 104, in start
+    self._start_process(self._path)
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\common\service.py", line 214, in _start_process
+    self.process = subprocess.Popen(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 193] %1 is not a valid Win32 application
+2026-06-08 10:51:05,763 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 10:51:05,780 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 10:51:09,482 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 10:51:10,785 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 10:51:11,966 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 10:51:11,966 - orchestrator - ERROR - Pipeline failed: [WinError 193] %1 is not a valid Win32 application
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 14, in run_pipeline
+    scrape_res = scraper.scrape()
+                 ^^^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 70, in scrape
+    driver = setup_driver()
+             ^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 37, in setup_driver
+    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=chrome_options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 55, in __init__
+    self.service.start()
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\common\service.py", line 104, in start
+    self._start_process(self._path)
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\common\service.py", line 214, in _start_process
+    self.process = subprocess.Popen(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 193] %1 is not a valid Win32 application
+2026-06-08 11:20:09,894 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 11:20:09,894 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 11:20:17,974 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:20:19,537 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:20:21,333 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 11:20:21,334 - scraper - INFO - Using ChromeDriver at: C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32\chromedriver.exe
+2026-06-08 11:20:26,773 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-08 11:20:30,753 - scraper - INFO - Accepted cookies
+2026-06-08 11:20:33,685 - scraper - INFO - Selected report: COVID-19 loan guarantee schemes repayment data: September 2025 (4 February 2026)
+2026-06-08 11:20:37,284 - scraper - INFO - Navigating to HTML report: https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2025/covid-19-loan-guarantee-schemes-repayment-data-september-2025
+2026-06-08 11:20:45,489 - orchestrator - INFO - Extracting data and metadata from HTML...
+2026-06-08 11:20:51,012 - orchestrator - INFO - Extracted data for 2025-Q3 (Released: 2026-02-04T11:00:00)
+2026-06-08 11:20:51,012 - orchestrator - INFO - Updating Master file...
+2026-06-08 11:20:51,212 - file_generator - WARNING - Quarter 2025-Q3 already exists in master. Appending anyway as requested.
+2026-06-08 11:20:51,212 - file_generator - INFO - Updated master file with 2025-Q3 data.
+2026-06-08 11:20:51,236 - orchestrator - INFO - Generating output files (Data, Meta, ZIP)...
+2026-06-08 11:20:51,355 - orchestrator - ERROR - Pipeline failed: Error tokenizing data. C error: Expected 6 fields in line 15, saw 11
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 44, in run_pipeline
+    file_generator.generate_outputs(metadata)
+  File "D:\Projects\GCLR_Runbook\file_generator.py", line 67, in generate_outputs
+    df_master = pd.read_csv(config.MASTER_FILE, header=None)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 306, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 1947, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 215, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 832, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 897, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 868, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 885, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2084, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 6 fields in line 15, saw 11
+
+2026-06-08 11:30:11,951 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 11:30:11,992 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 11:30:20,699 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:30:24,880 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:30:27,266 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 11:30:27,268 - scraper - INFO - Using ChromeDriver at: C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32\chromedriver.exe
+2026-06-08 11:30:31,512 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-08 11:30:36,214 - scraper - INFO - Accepted cookies
+2026-06-08 11:30:39,105 - scraper - INFO - Selected report: COVID-19 loan guarantee schemes repayment data: September 2025 (4 February 2026)
+2026-06-08 11:30:44,257 - scraper - INFO - Navigating to HTML report: https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2025/covid-19-loan-guarantee-schemes-repayment-data-september-2025
+2026-06-08 11:30:55,558 - orchestrator - INFO - Extracting data and metadata from HTML...
+2026-06-08 11:31:00,959 - orchestrator - INFO - Extracted data for 2025-Q3 (Released: 2026-02-04T11:00:00)
+2026-06-08 11:31:00,970 - orchestrator - INFO - Updating Master file...
+2026-06-08 11:31:00,999 - file_generator - WARNING - Quarter 2025-Q3 already exists in master. Appending anyway as requested.
+2026-06-08 11:31:01,000 - file_generator - INFO - Updated master file with 2025-Q3 data.
+2026-06-08 11:31:01,000 - orchestrator - INFO - Generating output files (Data, Meta, ZIP)...
+2026-06-08 11:31:07,973 - file_generator - INFO - Generated output ZIP: D:\Projects\GCLR_Runbook\Output\Run_20260608_113101\GCLR_RUNBOOK_20260204.zip
+2026-06-08 11:31:08,004 - orchestrator - INFO - Pipeline completed successfully.
+2026-06-08 11:51:07,722 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 11:51:07,722 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 11:51:09,393 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:51:10,285 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:51:10,910 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 11:51:10,910 - scraper - INFO - Using ChromeDriver at: C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32\chromedriver.exe
+2026-06-08 11:51:13,166 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-08 11:51:18,926 - scraper - INFO - Accepted cookies
+2026-06-08 11:51:20,455 - scraper - INFO - Selected report: COVID-19 loan guarantee schemes repayment data: December 2025 (12 May 2026)
+2026-06-08 11:51:24,028 - scraper - INFO - Navigating to HTML report: https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-december-2025/covid-19-loan-guarantee-schemes-repayment-data-december-2025
+2026-06-08 11:51:31,842 - orchestrator - INFO - Extracting data and metadata from HTML...
+2026-06-08 11:51:35,957 - orchestrator - INFO - Extracted data for 2025-Q4 (Released: 2026-05-12T11:00:00)
+2026-06-08 11:51:35,959 - orchestrator - INFO - Updating Master file...
+2026-06-08 11:51:36,089 - file_generator - INFO - Data for quarter 2025-Q4 already exists in master. Skipping update.
+2026-06-08 11:51:36,134 - orchestrator - INFO - Pipeline stopped: Data for 2025-Q4 already exists in Master.
+2026-06-08 11:53:58,646 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 11:53:58,646 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 11:53:59,908 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:54:00,621 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:54:01,320 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 11:54:01,320 - scraper - INFO - Using ChromeDriver at: C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32\chromedriver.exe
+2026-06-08 11:54:03,055 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-08 11:54:07,670 - scraper - INFO - Accepted cookies
+2026-06-08 11:54:13,087 - orchestrator - ERROR - Pipeline failed: Could not find target publication link.
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 14, in run_pipeline
+    scrape_res = scraper.scrape()
+                 ^^^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 136, in scrape
+    raise RuntimeError("Could not find target publication link.")
+RuntimeError: Could not find target publication link.
+2026-06-09 08:36:53,454 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-09 08:36:53,455 - WDM - INFO - ====== WebDriver manager ======
+2026-06-09 08:36:58,959 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-09 08:36:59,302 - WDM - INFO - There is no [win64] chromedriver "149.0.7827.55" for browser google-chrome "149.0.7827" in cache
+2026-06-09 08:37:01,925 - WDM - INFO - There is no [win64] chromedriver "149.0.7827.55" for browser google-chrome "149.0.7827" in cache
+2026-06-09 08:37:01,925 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-09 08:37:02,878 - WDM - INFO - WebDriver version 149.0.7827.55 selected
+2026-06-09 08:37:02,935 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/win64/chromedriver-win64.zip
+2026-06-09 08:37:03,025 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/win64/chromedriver-win64.zip
+2026-06-09 08:37:03,593 - WDM - INFO - Driver downloading response is 200
+2026-06-09 08:37:11,669 - WDM - INFO - Driver has been saved in cache [C:\Users\casto\.wdm\drivers\chromedriver\win64\149.0.7827.55]
+2026-06-09 08:37:11,696 - scraper - INFO - Using ChromeDriver at: C:\Users\casto\.wdm\drivers\chromedriver\win64\149.0.7827.55\chromedriver-win64/chromedriver.exe
+2026-06-09 08:37:17,359 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-09 08:37:24,406 - scraper - INFO - Accepted cookies
+2026-06-09 08:37:26,498 - scraper - INFO - Selected report: COVID-19 loan guarantee schemes repayment data: March 2026 (5 June 2026)
+2026-06-09 08:37:32,314 - scraper - INFO - Navigating to HTML report: https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-march-2026/covid-19-loan-guarantee-schemes-repayment-data-march-2026
+2026-06-09 08:37:41,984 - orchestrator - INFO - Extracting data and metadata from HTML...
+2026-06-09 08:37:46,145 - orchestrator - INFO - Extracted data for 2026-Q1 (Released: 2026-06-05T11:00:00)
+2026-06-09 08:37:46,145 - orchestrator - INFO - Updating Master file...
+2026-06-09 08:37:46,222 - file_generator - INFO - Master file missing trailing newline. Adding one before append.
+2026-06-09 08:37:46,229 - file_generator - INFO - Updated master file with 2026-Q1 data.
+2026-06-09 08:37:46,229 - orchestrator - INFO - Generating output files (Data, Meta, ZIP)...
+2026-06-09 08:37:55,705 - file_generator - INFO - Generated output ZIP: D:\Projects\GCLR_Runbook\Output\Run_20260609_083746\GCLR_RUNBOOK_20260605.zip
+2026-06-09 08:37:55,707 - orchestrator - INFO - Pipeline completed successfully.

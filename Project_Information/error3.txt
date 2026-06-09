@@ -1,0 +1,33 @@
+
+MarkCastro@DESKTOP-UP05FK7 MINGW64 /d/Projects/GCLR_Runbook
+$ python main.py
+2026-06-08 11:53:58,646 - orchestrator - INFO - Starting GCLR Runbook Pipeline...
+2026-06-08 11:53:58,646 - WDM - INFO - ====== WebDriver manager ======
+2026-06-08 11:53:59,908 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:54:00,621 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-08 11:54:01,320 - WDM - INFO - Driver [C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2026-06-08 11:54:01,320 - scraper - INFO - Using ChromeDriver at: C:\Users\Mark Castro\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32\chromedriver.exe
+
+DevTools listening on ws://127.0.0.1:50604/devtools/browser/c447faf1-32ee-4d50-8688-80278e27176d
+2026-06-08 11:54:03,055 - scraper - INFO - Navigating to https://www.gov.uk/government/collections/covid-19-loan-guarantee-schemes-repayment-data
+2026-06-08 11:54:07,670 - scraper - INFO - Accepted cookies
+[13936:10488:0608/115408.038:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+2026-06-08 11:54:13,087 - orchestrator - ERROR - Pipeline failed: Could not find target publication link.
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 14, in run_pipeline
+    scrape_res = scraper.scrape()
+                 ^^^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 136, in scrape
+    raise RuntimeError("Could not find target publication link.")
+RuntimeError: Could not find target publication link.
+Traceback (most recent call last):
+  File "D:\Projects\GCLR_Runbook\main.py", line 15, in <module>
+    orchestrator.run_pipeline()
+  File "D:\Projects\GCLR_Runbook\orchestrator.py", line 14, in run_pipeline
+    scrape_res = scraper.scrape()
+                 ^^^^^^^^^^^^^^^^
+  File "D:\Projects\GCLR_Runbook\scraper.py", line 136, in scrape
+    raise RuntimeError("Could not find target publication link.")
+RuntimeError: Could not find target publication link.
+
+MarkCastro@DESKTOP-UP05FK7 MINGW64 /d/Projects/GCLR_Runbook
